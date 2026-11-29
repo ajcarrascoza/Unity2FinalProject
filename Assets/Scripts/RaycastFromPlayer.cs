@@ -19,6 +19,7 @@ public class RaycastFromPlayer : MonoBehaviour
     bool doorUnlocked = false;
     MeshRenderer hitObj;
     public GameObject messageBox;
+    public GameObject cellDoor;
 
     
     
@@ -66,6 +67,9 @@ public class RaycastFromPlayer : MonoBehaviour
 
             bool canUseDoor = hit.collider.CompareTag("DoorButton")
                               && doorUnlocked;
+
+            bool canUseButton = hit.collider.CompareTag("Cell");
+                              
 
             if (canPickUp || canUseDoor)
             {
@@ -121,6 +125,12 @@ public class RaycastFromPlayer : MonoBehaviour
                 {
                     leftDoor.SetTrigger("OpenDoor");
                     rightDoor.SetTrigger("OpenDoor");
+                }
+
+                if (hit.collider.CompareTag("Cell"))
+                {
+                    Destroy(cellDoor);
+                    Debug.Log("Button Pressed!!!");
                 }
 
             }

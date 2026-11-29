@@ -7,12 +7,12 @@ public class KeypadTrigger : MonoBehaviour
     private void OnTriggerEnter(Collider other)
     {
         if (other.gameObject.CompareTag("Player"))
-            keyPadUI.GetComponent<KeypadScript>().Open(other.gameObject);
+            keyPadUI.GetComponent<ControlTrigger>().Open(other.gameObject);
     }
 
     private void OnTriggerExit(Collider other)
     {
         if (other.gameObject.CompareTag("Player"))
-            keyPadUI.GetComponent<KeypadScript>().Close();
+            keyPadUI.GetComponent<ControlTrigger>().Close();
     }
 }
