@@ -133,6 +133,11 @@ public class RaycastFromPlayer : MonoBehaviour
                     Debug.Log("Button Pressed!!!");
                 }
 
+                if (hit.collider.CompareTag("ControlPanel"))
+                {
+                    Debug.Log("Button Pressed!!!");
+                }
+
             }
         }
     }

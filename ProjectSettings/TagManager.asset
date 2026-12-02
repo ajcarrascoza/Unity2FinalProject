@@ -8,6 +8,7 @@ TagManager:
   - Ladder
   - DoorButton
   - Cell
+  - ControlPanel
   layers:
   - Default
   - TransparentFX
