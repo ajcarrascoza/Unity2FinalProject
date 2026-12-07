@@ -21,8 +21,13 @@ public class RaycastFromPlayer : MonoBehaviour
     public GameObject messageBox;
     public GameObject cellDoor;
 
-    
-    
+    public GameObject mazeDoorButton;
+    public Animator leftMazeDoor;
+    public Animator rightMazeDoor;
+    bool mazeDoorUnlocked = false;
+    bool guardsBeaten = false;
+
+
 
     // Start is called before the first frame update
     void Start()
@@ -45,6 +50,17 @@ public class RaycastFromPlayer : MonoBehaviour
         {
             doorButton.GetComponent<Renderer>().material.color = Color.red;
             doorUnlocked = false;
+        }
+
+        if (guardsBeaten)
+        {
+            mazeDoorButton.GetComponent<Renderer>().material.color = Color.green;
+            mazeDoorUnlocked = true;
+        }
+        else
+        {
+            mazeDoorButton.GetComponent<Renderer>().material.color = Color.red;
+            mazeDoorUnlocked = false;
         }
 
         // Clear the previous highlight and prompt.
@@ -125,6 +141,12 @@ public class RaycastFromPlayer : MonoBehaviour
                 {
                     leftDoor.SetTrigger("OpenDoor");
                     rightDoor.SetTrigger("OpenDoor");
+                }
+
+                if (hit.collider.CompareTag("DoorButton") && doorUnlocked)
+                {
+                    leftMazeDoor.SetTrigger("OpenDoor");
+                    rightMazeDoor.SetTrigger("OpenDoor");
                 }
 
                 if (hit.collider.CompareTag("Cell"))

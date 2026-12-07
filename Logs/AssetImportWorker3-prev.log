@@ -1,38 +1,49 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.4/respin/6000.4.12f1-6df48370b9ce' branch; Version is '6000.4.12f1 (3ca267ce8005) revision 3973735'; Using compiler version '194234433'; Build Type 'Release'
-OS: 'Windows 11  (10.0.26200) Enterprise' Language: 'en' Physical Memory: 32188 MB
+OS: 'Windows 11  (10.0.26300) Core' Language: 'en' Physical Memory: 15652 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-02T16:38:02Z
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-008027372" at "2026-12-02T16:38:02.8179702Z"
+Date: 2026-12-03T02:11:39Z
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-andyc" at "2026-12-03T02:11:39.7236071Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 30048, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              b1044d28853d40048b458573364a6d64
+  Correlation Id:          5ad56021d108684d9bcd1f6937d8a797
+  External correlation Id: 6028528502224371091
+  Machine Id:              3PEGU7Gar84QI+3pNqkN5Trf8/M=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-andyc" (connect: 0.01s, validation: 0.00s, handshake: 0.12s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-andyc-notifications" at "2026-12-03T02:11:39.8574505Z"
+[Licensing::Module] Licensing Background thread has ended after 0.14s
 
 COMMAND LINE ARGUMENTS:
-C:\Program Files\Unity 6000.4.12f1\Editor\Unity.exe
+C:\Program Files\Unity\Hub\Editor\6000.4.12f1\Editor\Unity.exe
 -adb2
 -batchMode
 -noUpm
 -name
 AssetImportWorker3
 -projectPath
-C:/Users/008027372/OneDrive - New England Institute of Technology/Desktop/myprojects/Unity2FinalProject
+C:/School/Term 5 (New)/Unity II/UnityIIFinalProject
 -logFile
 Logs/AssetImportWorker3.log
 -srvPort
-64129
+57348
 -licensingIpc
-LicenseClient-008027372
+LicenseClient-andyc
 -force-d3d12
 -job-worker-count
-9
+7
 -background-job-worker-count
 8
 -gc-helper-count
 1
 -name
 AssetImport
-Successfully changed project path to: C:/Users/008027372/OneDrive - New England Institute of Technology/Desktop/myprojects/Unity2FinalProject
-C:/Users/008027372/OneDrive - New England Institute of Technology/Desktop/myprojects/Unity2FinalProject
+Successfully changed project path to: C:/School/Term 5 (New)/Unity II/UnityIIFinalProject
+C:/School/Term 5 (New)/Unity II/UnityIIFinalProject
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
@@ -68,17 +79,13 @@ C:/Users/008027372/OneDrive - New England Institute of Technology/Desktop/myproj
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [27272]  Target information:
+Player connection [1516]  Target information:
 
-Player connection [27272]  * "[IP] 10.72.46.40 [Port] 0 [Flags] 2 [Guid] 58967115 [EditorId] 58967115 [Version] 1048832 [Id] WindowsEditor(7,N209B3) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [1516]  * "[IP] 192.168.1.215 [Port] 0 [Flags] 2 [Guid] 565303001 [EditorId] 565303001 [Version] 1048832 [Id] WindowsEditor(7,AndyLaptop) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [27272]  * "[IP] 192.168.132.1 [Port] 0 [Flags] 2 [Guid] 58967115 [EditorId] 58967115 [Version] 1048832 [Id] WindowsEditor(7,N209B3) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
-
-Player connection [27272]  * "[IP] 192.168.61.1 [Port] 0 [Flags] 2 [Guid] 58967115 [EditorId] 58967115 [Version] 1048832 [Id] WindowsEditor(7,N209B3) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
-
-Player connection [27272] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [27272] Host joined alternative multi-casting on [225.0.0.222:34997]...
-JobSystem: Creating JobQueue using job-worker-count value 9
+Player connection [1516] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [1516] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
@@ -89,57 +96,30 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 6.74 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 62.74 ms, found 4 plugins.
 Initialize engine version: 6000.4.12f1 (3ca267ce8005)
-[Subsystems] Discovering subsystems at path C:/Program Files/Unity 6000.4.12f1/Editor/Data/Resources/UnitySubsystems
-[Subsystems] Discovering subsystems at path C:/Users/008027372/OneDrive - New England Institute of Technology/Desktop/myprojects/Unity2FinalProject/Assets
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.4.12f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/School/Term 5 (New)/Unity II/UnityIIFinalProject/Assets
 Forcing GfxDevice: Direct3D 12
 GfxDevice: creating device client; kGfxThreadingModeNonThreaded
 d3d12: failed to query info queue interface (0x80004002).
 Direct3D:
     Version:         Direct3D 12 [level 12.2]
-    Renderer:        NVIDIA GeForce RTX 5070 (ID=0x2f04)
+    Renderer:        NVIDIA GeForce RTX 4060 Laptop GPU (ID=0x28e0)
     Vendor:          NVIDIA
-    VRAM:            11944 MB
-    App VRAM Budget: 11176 MB
-    Driver:          32.0.16.1088
+    VRAM:            7956 MB
+    App VRAM Budget: 7188 MB
+    Driver:          32.0.15.9159
 Initialize mono
-Mono path[0] = 'C:/Program Files/Unity 6000.4.12f1/Editor/Data/Managed'
-Mono path[1] = 'C:/Program Files/Unity 6000.4.12f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
-Mono config path = 'C:/Program Files/Unity 6000.4.12f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56500
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.4.12f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.4.12f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.4.12f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56948
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
-Register platform support module: C:/Program Files/Unity 6000.4.12f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-[Licensing::Module] Licensing is not yet initialized.
-[Licensing::Client] Error: HandshakeResponse reported an error:
-	ResponseCode: 505
-	ResponseStatus: Unsupported protocol version '1.18.1'.
-[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-008027372"
-[Licensing::IpcConnector] LicenseClient-008027372 channel disconnected successfully.
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-008027372-6000.4.12" at "2026-12-02T16:38:05.2297773Z"
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 30644, path: "C:/Program Files/Unity 6000.4.12f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
-[Licensing::Module] LicensingClient has failed validation; ignoring
-[Licensing::Client] Handshaking with LicensingClient:
-  Version:                 1.18.1+9fbee8e
-  Session Id:              4ac6cb0c0a05409f9646105087b03f60
-  Correlation Id:          240892da6cc508fd9a1bf6fa60b51808
-  External correlation Id: 1292568192448119693
-  Machine Id:              0oCUeMC1jipT4SbGYlCUTBMz5Wk=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-008027372-6000.4.12" (connect: 0.00s, validation: 0.00s, handshake: 0.01s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-008027372-6000.4.12-notifications" at "2026-12-02T16:38:05.2458626Z"
-[Licensing::Module] Licensing Background thread has ended after 2.43s
-[Licensing::Module] Licensing is initialized (took 0.45s).
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] License group:
-  Id: 2475991243353-UnityPersXXXX
-  Product: Unity Personal
-  Type: Assigned
-  Expiration: Unlimited
-Register platform support module: C:/Program Files/Unity 6000.4.12f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
-Registered in 0.452647 seconds.
-Native extension for Android target not found
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.12f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.280483 seconds.
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
@@ -147,26 +127,873 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.300 seconds
-Domain Reload Profiling: 1169ms
-	BeginReloadAssembly (147ms)
-	RebuildCommonClasses (38ms)
-	RebuildNativeTypeToScriptingClass (8ms)
-	initialDomainReloadingComplete (521ms)
-	LoadAllAssembliesAndSetupDomain (154ms)
-		LoadAssemblies (144ms)
-		AnalyzeDomain (145ms)
-			TypeCache.Refresh (144ms)
-				TypeCache.ScanAssembly (132ms)
-	FinalizeReload (301ms)
+- Finished resetting the current domain, in  0.460 seconds
+Domain Reload Profiling: 1974ms
+	BeginReloadAssembly (139ms)
+	RebuildCommonClasses (216ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (358ms)
+	LoadAllAssembliesAndSetupDomain (787ms)
+		LoadAssemblies (133ms)
+		AnalyzeDomain (778ms)
+			TypeCache.Refresh (776ms)
+				TypeCache.ScanAssembly (553ms)
+	FinalizeReload (462ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (39ms)
-			BeforeProcessingInitializeOnLoad (72ms)
-			ProcessInitializeOnLoadAttributes (80ms)
-			ProcessInitializeOnLoadMethodAttributes (67ms)
+			InitializePlatformSupportModulesInManaged (49ms)
+			BeforeProcessingInitializeOnLoad (94ms)
+			ProcessInitializeOnLoadAttributes (125ms)
+			ProcessInitializeOnLoadMethodAttributes (113ms)
 ========================================================================
 Worker process is ready to serve import requests
 Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 2475843727817-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Assembly Assembly-CSharp-Editor-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor-firstpass.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-firstpass.dll not valid. Loading of assembly skipped.
+Assembly DocCodeExamples.dll at Library/ScriptAssemblies/DocCodeExamples.dll not valid. Loading of assembly skipped.
+Assembly TestNewCustomAssembly.dll at Library/ScriptAssemblies/TestNewCustomAssembly.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.BurstCompatibilityGen.dll at Library/ScriptAssemblies/Unity.Collections.BurstCompatibilityGen.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.DocCodeSamples.dll at Library/ScriptAssemblies/Unity.Collections.DocCodeSamples.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.PerformanceTests.dll at Library/ScriptAssemblies/Unity.Collections.PerformanceTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.dll at Library/ScriptAssemblies/Unity.Collections.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.Playmode.dll at Library/ScriptAssemblies/Unity.Collections.Tests.Playmode.dll not valid. Loading of assembly skipped.
+Assembly Unity.InputSystem.IntegrationTests.dll at Library/ScriptAssemblies/Unity.InputSystem.IntegrationTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Mathematics.Tests.dll at Library/ScriptAssemblies/Unity.Mathematics.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Editor.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Nuget.Mono-Cecil.dll at Library/ScriptAssemblies/Unity.Nuget.Mono-Cecil.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Config.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Config.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Searcher.EditorTests.dll at Library/ScriptAssemblies/Unity.Searcher.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Settings.Tests.dll at Library/ScriptAssemblies/Unity.Settings.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.ShaderGraph.Editor.Tests.dll at Library/ScriptAssemblies/Unity.ShaderGraph.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Editor.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.UnifiedRayTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.UnifiedRayTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.Common.Tests.dll at Library/ScriptAssemblies/UnityEditor.UI.Common.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.EditorTests.dll at Library/ScriptAssemblies/UnityEditor.UI.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.UI.Tests.dll at Library/ScriptAssemblies/UnityEngine.UI.Tests.dll not valid. Loading of assembly skipped.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Refreshing native plugins compatible for Editor in 2.06 ms, found 4 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-UnityIIFinalProject
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.977 seconds
+Domain Reload Profiling: 10384ms
+	BeginReloadAssembly (200ms)
+		DisableScriptedObjects (5ms)
+		CreateAndSetChildDomain (40ms)
+	RebuildCommonClasses (36ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (6900ms)
+	LoadAllAssembliesAndSetupDomain (2259ms)
+		LoadAssemblies (2088ms)
+		AnalyzeDomain (277ms)
+			TypeCache.Refresh (192ms)
+				TypeCache.ScanAssembly (177ms)
+			BuildScriptInfoCaches (70ms)
+			ResolveRequiredComponents (14ms)
+	FinalizeReload (978ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (179ms)
+			ProcessInitializeOnLoadAttributes (370ms)
+			ProcessInitializeOnLoadMethodAttributes (117ms)
+			AfterProcessingInitializeOnLoad (10ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 2.24 ms, found 4 plugins.
+Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6932 unused Assets / (5.4 MB). Loaded Objects now: 7774.
+Memory consumption went from 162.2 MB to 156.8 MB.
+Total: 11.420000 ms (FindLiveObjects: 1.091800 ms CreateObjectMapping: 0.776100 ms MarkObjects: 6.040200 ms  DeleteObjects: 3.509500 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 91646.465347 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-392_comp_light.exr
+  importAddress: Guid(846143c5dcaf4aa478ab966054306b2e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-392_comp_light.exr using Guid(846143c5dcaf4aa478ab966054306b2e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c7a3c7da75bbace1387e0bd07210fa4c') in 0.1078918 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c108be5a1a8ce701cc9b2fd398267617 DependenciesID=ceedc3bded7bcd311d4aed6c0c12f13a StaticDependenciesID=3ae83adff4a1ba18f7558532524b03a7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-401_comp_dir.png
+  importAddress: Guid(0cbe3f8c5c3f9bb4b8e33ea60db10c19) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-401_comp_dir.png using Guid(0cbe3f8c5c3f9bb4b8e33ea60db10c19) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '20c2df84f684cfeda47115b52b671cad') in 0.0188184 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fb39eab78b57fdcddf8121322cdaf953 DependenciesID=370a8d911c14f6a47ecf749c4e073c1c StaticDependenciesID=d81906d2d584c87b1acb693c217ccdb4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-403_comp_dir.png
+  importAddress: Guid(89922395a7c14834b8404f384a69811b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-403_comp_dir.png using Guid(89922395a7c14834b8404f384a69811b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '91361cfa7c90208031e26b95765fe28b') in 0.0149096 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ed1f59babf024b737983830ea75d0967 DependenciesID=181d0a168339f94c04f97416511b8a26 StaticDependenciesID=30ddf7f66e2947460bcf1f46280328c1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-402_comp_light.exr
+  importAddress: Guid(bb1061415e1cd36428d58be35168d2eb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-402_comp_light.exr using Guid(bb1061415e1cd36428d58be35168d2eb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9d4833b30c159197408e9f69879933ff') in 0.0143166 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d85a1d2751d834fdb7622a159ca37422 DependenciesID=0a53e901254f7b2f91bc7a4e6bf9e19f StaticDependenciesID=a24f81b0d1b5c5267ad86de292935683 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Low Poly Prison/Meshes/SM_Wall_800.fbx
+  importAddress: Guid(cd57ce1d8b0dc6a4db8b69256448ccd9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Meshes/SM_Wall_800.fbx using Guid(cd57ce1d8b0dc6a4db8b69256448ccd9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter)MaterialLocation.External is obsolete. External Material Location is no longer supported. (Assets/Low Poly Prison/Meshes/SM_Wall_800.fbx)
+ -> (Import Result ID: '44199bed844975aee104b6a7ba8cf53f') in 0.0740095 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=541dd7defbe66f22588651946a020673 DependenciesID=a6de4b9542c5996e0f72ec13cd3c7221 StaticDependenciesID=1438206da131cf17f53bae128e741cd7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 13
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_Mirror_01.prefab
+  importAddress: Guid(ad9a5108aad6c0e44bad9fd2537fc6bf) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/Low Poly Prison/Prefabs/SM_Mirror_01.prefab using Guid(ad9a5108aad6c0e44bad9fd2537fc6bf) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (Import Result ID: '9bd9c25cffb69ff623ad7a988a2b3eca') in 0.0223068 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ddb0944d75884d60cad1797235da2609 DependenciesID=308c651df8a47f823d1e769c84313461 StaticDependenciesID=c3cb831da8166cbea9a4823627f296db 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 12
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Low Poly Prison/Meshes/SM_Webkam_01.fbx
+  importAddress: Guid(a1242961d3552aa44872db7aea39391f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Meshes/SM_Webkam_01.fbx using Guid(a1242961d3552aa44872db7aea39391f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter)MaterialLocation.External is obsolete. External Material Location is no longer supported. (Assets/Low Poly Prison/Meshes/SM_Webkam_01.fbx)
+ -> (Import Result ID: 'b4f84e14131d9f86b578943bf83dca33') in 0.0217927 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a1247d07caf07b956821e296a695f18a DependenciesID=6c2b7f9385fd266830ff5fa30126f71d StaticDependenciesID=fd94cb66b87db63941aee1156fa2b690 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-45_comp_dir.png
+  importAddress: Guid(22e6479a84a3a304fb779ddf594e7d10) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-45_comp_dir.png using Guid(22e6479a84a3a304fb779ddf594e7d10) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '632915d90657a615a315ba31b1ef6542') in 0.0162037 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8a557e543f8034b12f316dfa18d640b8 DependenciesID=422cb8719f7b31edd33eaf1b38151f58 StaticDependenciesID=1566395898ba054f910df7a5bd422bad 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-49_comp_dir.png
+  importAddress: Guid(21632ebf7cc042d4d9cf4b955798e832) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-49_comp_dir.png using Guid(21632ebf7cc042d4d9cf4b955798e832) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd4bc09d4887e5bb7ecda953d4612a900') in 0.0151366 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8a91d489e4621c0db99670dcc2b5d4ee DependenciesID=d145d0c3ffc91bda22305e9814e025d8 StaticDependenciesID=252837fc5253037438e38a157a5200d3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-40_comp_dir.png
+  importAddress: Guid(13ebb9cede984ae42a688164f1280dc3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-40_comp_dir.png using Guid(13ebb9cede984ae42a688164f1280dc3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a8ad8f059323ba885edb90f600e901fc') in 0.014348 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=414360f552ea9814e5744b4162a5c433 DependenciesID=5e92cbb2f7339e55f38eba6bf6aad2ba StaticDependenciesID=d578e08118d5199ce0a172ee1f9585f5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-47_comp_dir.png
+  importAddress: Guid(bb0ab49878d18034dabfb6edab595957) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-47_comp_dir.png using Guid(bb0ab49878d18034dabfb6edab595957) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b2a1fb509d74777075cc1a239f3255d3') in 0.0195439 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6d35dba25b07b07845a64e224d91e927 DependenciesID=3a3733c93213540f72b04fd1e1fa6762 StaticDependenciesID=1ef9f89f676f308a1fbb62f529607f3f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-47_comp_light.exr
+  importAddress: Guid(5eb3f12645f07184fb496f76de162f27) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-47_comp_light.exr using Guid(5eb3f12645f07184fb496f76de162f27) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7ffd22d8c4c564c0e998cdd7b25142c1') in 0.0173815 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5ee8c42e108714466eb2c1f2bf836c89 DependenciesID=6dbf29c96d75027729982d1c70517fe6 StaticDependenciesID=d6ddffec534f1423d1f186387324f1fb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-41_comp_light.exr
+  importAddress: Guid(01c9bc965e9d2574a9077481bb3cc0ed) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-41_comp_light.exr using Guid(01c9bc965e9d2574a9077481bb3cc0ed) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6cf85d4fc6417e22d2cbbe489acca796') in 0.0155089 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fed9051de9570840526215be41d47c55 DependenciesID=99d5562803db9ddd0984f3d6a5df1df3 StaticDependenciesID=158e56810f356e1e3c67c7e00d89647d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-42_comp_light.exr
+  importAddress: Guid(6ee3befe8aab74a43a38cfa59dcb35b7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-42_comp_light.exr using Guid(6ee3befe8aab74a43a38cfa59dcb35b7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ae23647d37897e7ff4dcc782748b14b5') in 0.0141539 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a1681396ccf1809ad8361ebd32b89303 DependenciesID=40ff3d93b623cbc2e3fca14c4cca5b6f StaticDependenciesID=79d092a6941ed8e40eb2052ae9f1a754 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-4_comp_dir.png
+  importAddress: Guid(962662c42c5b17145830fa6e58292dea) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-4_comp_dir.png using Guid(962662c42c5b17145830fa6e58292dea) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'de401472a321ed1066e449d080d0eb9f') in 0.0118397 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e31f60479f55c3bad78d0440c3955baf DependenciesID=a7b7f879e46cee43034bdb7c794db985 StaticDependenciesID=80cbdb1bd5d38f12ea0b13c183494d41 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Low Poly Prison/Meshes/SM_DoorFrame_A1_600.fbx
+  importAddress: Guid(7456918691f822f459f1ad4db2c92329) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Meshes/SM_DoorFrame_A1_600.fbx using Guid(7456918691f822f459f1ad4db2c92329) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter)MaterialLocation.External is obsolete. External Material Location is no longer supported. (Assets/Low Poly Prison/Meshes/SM_DoorFrame_A1_600.fbx)
+ -> (Import Result ID: '22c4eecaefd20b5a14029dbbf553251a') in 0.025961 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7a8178f20534150c70ecbb2b253b39c2 DependenciesID=ea0dde98fa16a3d5a698b9f4c8a15546 StaticDependenciesID=a1ff45cee48c3e8c566880e88e4f5cbc 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-61_comp_dir.png
+  importAddress: Guid(145043c48dbc60e4ab0e332dd9ac7ea5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-61_comp_dir.png using Guid(145043c48dbc60e4ab0e332dd9ac7ea5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '26de256b2cdd98fc7c2ca3fc5f4bf9be') in 0.0163855 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3b8c8a40677b42f1f442a9b54aa3a5e7 DependenciesID=d0bf72f567e920646b9b60c718c341d6 StaticDependenciesID=8159bfaed82b4d96e4ac97d88ec1e9ba 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-60_comp_dir.png
+  importAddress: Guid(72146cfbe55b33346adc9640476b424e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-60_comp_dir.png using Guid(72146cfbe55b33346adc9640476b424e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c2f9825fd7718aaf87e7c4df088c0cc4') in 0.0137889 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a8f95bef1d63efc87dfbc6efc4736ee6 DependenciesID=08f950f718ec7cdd9420e2488adc2e63 StaticDependenciesID=4a00506da6e663f30fd395a7524ca14e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-44_comp_light.exr
+  importAddress: Guid(e052a8b89f7b01b45bf2bcbc3640cb10) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-44_comp_light.exr using Guid(e052a8b89f7b01b45bf2bcbc3640cb10) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '470a4535426b0be2990c8bdbc63c3f79') in 0.0140429 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=852d0b431dcf2c3496edb2f3f6c5c41a DependenciesID=5a653e6269c3851463a27d7233eb2a36 StaticDependenciesID=cabb47a8b15cfb9b1f0f938ed90e28a5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-57_comp_light.exr
+  importAddress: Guid(e5fa2cebdb09db3468b32dd2f5b7677b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-57_comp_light.exr using Guid(e5fa2cebdb09db3468b32dd2f5b7677b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b5dac5fad34b0a69a232636291445102') in 0.013856 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3a87d3cf52df076c69de07f4d12b4673 DependenciesID=663983a64570b0219a69c8643238762c StaticDependenciesID=63310ed4e42328af05f6cd799ddb239b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-46_comp_dir.png
+  importAddress: Guid(e27f1e360b510ba458827f0b4360a44c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-46_comp_dir.png using Guid(e27f1e360b510ba458827f0b4360a44c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2451b5cc9e14fc748f7c4bf6d68c1bc9') in 0.0141582 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=44307738e3abd344b53ff24ed8b40c34 DependenciesID=4486df564f3336b400e8525bad3846e1 StaticDependenciesID=16aacf887a2863592b2bbf8364dd2d43 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-55_comp_dir.png
+  importAddress: Guid(90b821bb34298b748be297e95971f948) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-55_comp_dir.png using Guid(90b821bb34298b748be297e95971f948) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c595cc594e64b0f586fa39eebe9c9b60') in 0.0142003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f97e00d45c167b34adaaae1fd9b228cd DependenciesID=00e01495e1e5fc4bd0d19037792ca846 StaticDependenciesID=0bfedd442089799ae22d5c86e47336f9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-150_comp_dir.png
+  importAddress: Guid(8dcc5f22e92e9854f8163ddb577cc4af) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-150_comp_dir.png using Guid(8dcc5f22e92e9854f8163ddb577cc4af) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1d971bfbee92845948dd8d0f7ba21838') in 0.0144151 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8d1bf7f4a526567e993800286f72ab6f DependenciesID=5a98737af98a0df20bfb2d10faeba345 StaticDependenciesID=62eeecf2d64485acbc0d46397c377d8c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-66_comp_dir.png
+  importAddress: Guid(46a708d2a204f044ebdd1c1d9f5be35c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-66_comp_dir.png using Guid(46a708d2a204f044ebdd1c1d9f5be35c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '835e3a0709a8049c2df52cd49fc4b803') in 0.0138469 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=69e57080cf1f904431ec64c683572b3a DependenciesID=bdfccb27c7d42c7cce4f1b74146b0e1e StaticDependenciesID=27c9293b9d77fc70a2a68a97b7ff0eec 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-74_comp_light.exr
+  importAddress: Guid(e0c069670ff6e2241b38cefc70ed2585) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-74_comp_light.exr using Guid(e0c069670ff6e2241b38cefc70ed2585) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7040631ebdd32b7181a8dac345b68866') in 0.0131659 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=713f02445f17acaaff91b2313f581fa3 DependenciesID=ac8b236c99c7284bbfd7285fdf72e6c7 StaticDependenciesID=4e7cc82f2155af99fe7117b8f3ddd992 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-67_comp_dir.png
+  importAddress: Guid(c15fae3c109c0c3428a2b968347fd37c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-67_comp_dir.png using Guid(c15fae3c109c0c3428a2b968347fd37c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '40a8995e75f858e91706afa5bfef9188') in 0.0134684 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=524ed3f112e768b2dc1c44e2fec5460e DependenciesID=460851ff6389b28697b2e7f3faa1f80c StaticDependenciesID=e04f6b30dc38dbe75ca475b0762fa7e0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-62_comp_light.exr
+  importAddress: Guid(3e53b031e1753d143af12a61da8c2341) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-62_comp_light.exr using Guid(3e53b031e1753d143af12a61da8c2341) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3b02e7d96d283f833d8ec22c8596811d') in 0.012696 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=43b7480dda3a8d4b1b53f0560ff0da2d DependenciesID=ed622de01ec95f1cdbf22d03bae71682 StaticDependenciesID=3dab3fcc680cd8d9c545e64eefe3f66f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-66_comp_light.exr
+  importAddress: Guid(7aa94ca4290fa4c44812dff0b5cf082d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-66_comp_light.exr using Guid(7aa94ca4290fa4c44812dff0b5cf082d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '11ff103cf258fb66c78e29ca626ce353') in 0.012484 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d5bc1593c26a1be1c51b784f5302edc4 DependenciesID=7434ea0782a37dc02e3ffda2a5889dc7 StaticDependenciesID=d284fd9d086678cd95d91d767e9972d9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-71_comp_light.exr
+  importAddress: Guid(0f1cea5983b3de941a1bea68f7145eed) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-71_comp_light.exr using Guid(0f1cea5983b3de941a1bea68f7145eed) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ad4df6495bc7eafe6f43062529365407') in 0.0133503 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c0c8d9b382d8d675b1bdcf3fcbd37b4a DependenciesID=ace6e57686f1f313669a4fcd09df869e StaticDependenciesID=7afc89fd49ae56c9f547637117b63633 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-65_comp_dir.png
+  importAddress: Guid(7abd0e484f896ee4e94db0e5c9fc8bca) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-65_comp_dir.png using Guid(7abd0e484f896ee4e94db0e5c9fc8bca) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1fc47a8fa618227a7dd093eee15e0a49') in 0.0137179 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c88b785933ce03ce0043948d26fd4ce9 DependenciesID=ff72f8c947430c2596817503fb794247 StaticDependenciesID=dbe5ac20fbfcb43837bd51e4802217fa 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-75_comp_light.exr
+  importAddress: Guid(45cde5c2fc2f95546a151367d82947fa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-75_comp_light.exr using Guid(45cde5c2fc2f95546a151367d82947fa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f76012edf06faf0a1364b5981ac1e134') in 0.0152914 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fd345b2d23ccb0ab64889a0c5c0371cf DependenciesID=6f05a0610a5f5a9206248eeefb259024 StaticDependenciesID=06f31fd649b7d99c6ad1c19f8a0848e6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-78_comp_dir.png
+  importAddress: Guid(288a345e7e1973048a24098d5d757c4a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-78_comp_dir.png using Guid(288a345e7e1973048a24098d5d757c4a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e0450006547315e82b6849e79e48de00') in 0.0114439 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e254c89c7f5aba4b0b762daade4417d1 DependenciesID=5929adc94168d06e1d4a19eb3fbcf628 StaticDependenciesID=4a66e814e217940d836427aa199255ad 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-85_comp_dir.png
+  importAddress: Guid(512061e9fa8da6c4489916d902576143) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-85_comp_dir.png using Guid(512061e9fa8da6c4489916d902576143) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd9e7d516938e142ffc9049e3e92af9a7') in 0.0129274 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7bc9682d706728033473a4de27cea82e DependenciesID=0331c1df7162e78419d9a2fa1630a138 StaticDependenciesID=62309b6dcadd343e1e4adbe69cfe426f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-77_comp_light.exr
+  importAddress: Guid(2f12dd4034ec32a4ab90c7f55f759752) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-77_comp_light.exr using Guid(2f12dd4034ec32a4ab90c7f55f759752) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'aac4830f3e260db365f156ad68e0e41c') in 0.0125192 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0ea4a6b212ccc472c444b8af9bf1dc7a DependenciesID=192a93bb9cf53b288b180f8218164d18 StaticDependenciesID=d03b4c8aa77ffb9099df1ff743437669 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-89_comp_dir.png
+  importAddress: Guid(deb9a08fe9966e84caecdc5dbe362803) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-89_comp_dir.png using Guid(deb9a08fe9966e84caecdc5dbe362803) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3ed3f1b64664cc2085edbae32d2899ec') in 0.0141694 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=96d109c83c8e87f2d906733297ab58ed DependenciesID=f91159fc3b4e5e882ec8c9feeed3ecfd StaticDependenciesID=cb4d5da054c3e3b35516b971dd91d805 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-84_comp_dir.png
+  importAddress: Guid(c149950eb6636ef4eb2e0b0f73d251cd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-84_comp_dir.png using Guid(c149950eb6636ef4eb2e0b0f73d251cd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd20f6a572a9f804e9fa21b170abb9e39') in 0.0132352 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c00c353cfedd9065f66b8853f229a5a6 DependenciesID=b89a5d7965d7d67d2944429e16d47944 StaticDependenciesID=d1b31586390ac95efbc1487190061a65 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-7_comp_light.exr
+  importAddress: Guid(5f7a742a3853fbd4ab39721b31ba4963) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-7_comp_light.exr using Guid(5f7a742a3853fbd4ab39721b31ba4963) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f42602deab8328ebff6951ae6723d36c') in 0.0119493 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=aad64cbc03cd46f02fd7e82d28ede5f4 DependenciesID=18c4d8d88790b46f235211b6b354cc38 StaticDependenciesID=2194de180148166f17429daa0e3c4daf 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-87_comp_light.exr
+  importAddress: Guid(f17aac1e32a38d640b5a7d20710929fc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-87_comp_light.exr using Guid(f17aac1e32a38d640b5a7d20710929fc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '656f95c643d1baaca3ac1e67efc01ea2') in 0.0143515 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f2231ffb60d2f3caccf87d4b8c5d192b DependenciesID=369cdf123f1acad4c13d96592db6f1f9 StaticDependenciesID=6045d0ce6181c9c1e77874888b978b06 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-87_comp_dir.png
+  importAddress: Guid(357c22c2ae14fdc498dd509bacf5fd81) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-87_comp_dir.png using Guid(357c22c2ae14fdc498dd509bacf5fd81) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '50abd98121fb1333735698dc422fe281') in 0.0147753 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6c7a1785f83bf3948dc317a24b80c845 DependenciesID=cbc443dfd3a22ef1cba32cf5da412b53 StaticDependenciesID=4e0cec415de2e3349ea7b49d91018f20 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Low Poly Prison/Meshes/Materials/T_Generic_Colors 3.mat
+  importAddress: Guid(45ce454bacf3d4848b3d9bfbcf8bb84b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Meshes/Materials/T_Generic_Colors 3.mat using Guid(45ce454bacf3d4848b3d9bfbcf8bb84b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b5061b2b6f91cfc6cdf62cdd0b8bfa6b') in 0.027039 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3197c99eee52afbc13e6a80285cad8fc DependenciesID=a8d5de5ef991361761c5bf9be136fc14 StaticDependenciesID=35a0d0e3587be83895440ac51481dd80 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-95_comp_light.exr
+  importAddress: Guid(62d40b041cf489342b704a2cbf6aa486) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-95_comp_light.exr using Guid(62d40b041cf489342b704a2cbf6aa486) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9777c1953e7191375f600265ef3053ce') in 0.0177855 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=70c8aba6458aff73db10a872c4edd41f DependenciesID=08c1212f05f3825b3770207662b70d91 StaticDependenciesID=a9319cc2fe06bb428ce57e795f813abe 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-93_comp_light.exr
+  importAddress: Guid(b7798fa7c4399ca4aabd36324606623f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-93_comp_light.exr using Guid(b7798fa7c4399ca4aabd36324606623f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b152f400e77d76d375790218c685944b') in 0.0167316 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=355b6add3e604e5d50bce6709c1df552 DependenciesID=3ba9e966e6f334159ac3b39edc195157 StaticDependenciesID=71733b76af2430ddd19be05a01850d11 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-94_comp_dir.png
+  importAddress: Guid(2fe837e3a7d63474b9ed0fc42cfb0c3b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-94_comp_dir.png using Guid(2fe837e3a7d63474b9ed0fc42cfb0c3b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '93b68c7a4ed3cd04e3c4e4179c8c2ef1') in 0.0159198 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=df4fadf7f11a1dade03574e83c4345b8 DependenciesID=2b1cb47545bc8670dfe654fabcb7e4d6 StaticDependenciesID=14cc11b591b9b1705be1aef84bf3a4f4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-93_comp_dir.png
+  importAddress: Guid(cfa8eb0fd0bd10c498fcdafca3a7d685) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-93_comp_dir.png using Guid(cfa8eb0fd0bd10c498fcdafca3a7d685) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b8757153295051054539d2bb522ccd2d') in 0.015885 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d1704ff6a683fa574a9f59abaa3b4197 DependenciesID=9347ddb2222a49daa52da54296705639 StaticDependenciesID=9b0cb6d513635cf1414af432a0439a6f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-98_comp_light.exr
+  importAddress: Guid(81b419bc201c90e4ea539bd001e949a9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-98_comp_light.exr using Guid(81b419bc201c90e4ea539bd001e949a9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7ed81f9846d3b714b198a3e7425b9a53') in 0.0159204 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f817bc083d635a8c088efe8e7b10c913 DependenciesID=705a0816cf5455ef4208f377492a33c8 StaticDependenciesID=13ce01f11444e20b1b786221928bdf0b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-90_comp_dir.png
+  importAddress: Guid(b763eed1fcb54cf44873949e7994024d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-90_comp_dir.png using Guid(b763eed1fcb54cf44873949e7994024d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '92653c9eb8659defd5bead29e32b6000') in 0.0171441 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a052f1d27fbba013247fb189c6b7a9b2 DependenciesID=e6b9d999374468e60ccb89582a58aa40 StaticDependenciesID=c661c2b7d7ec12facb24c341c0d64367 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-203_comp_dir.png
+  importAddress: Guid(cb7ead2a3d0de964788cc5940be650e0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-203_comp_dir.png using Guid(cb7ead2a3d0de964788cc5940be650e0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a6750f1184ea8fa79b146173662f4577') in 0.0169907 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b591365450abfa32fa64bda5cebba19b DependenciesID=833acdd02b0c7f2b72683bc2ffbc12ce StaticDependenciesID=434ba73904ce4f7676d02fb8496de7fd 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-235_comp_dir.png
+  importAddress: Guid(40191aa5f640e4a4bb4b90a4236fa905) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-235_comp_dir.png using Guid(40191aa5f640e4a4bb4b90a4236fa905) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f292080b8bcf581123396a1eb882080b') in 0.0177439 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2da97a06611566a83b6e1435a1553769 DependenciesID=0119800d5b3afd4ad254ef04dea003c0 StaticDependenciesID=82be521e2f7c926d0025c116475b1b07 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_Trash_01.prefab
+  importAddress: Guid(d92f6657a1531ea4aa85fd1333e7119b) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/Low Poly Prison/Prefabs/SM_Trash_01.prefab using Guid(d92f6657a1531ea4aa85fd1333e7119b) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (Import Result ID: '0b881e27caae41a4446be533dac61cb6') in 0.0175529 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4d4eb290a7d86d7a50b58021543f8e97 DependenciesID=2dc4e819d4728e766d702830402b3c4c StaticDependenciesID=d470dff8ef300c79100ece391ccb0cd0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Low Poly Prison/Meshes/SM_Trash_01.fbx
+  importAddress: Guid(2fae28d46879efb4e84dc9ec07c8e9c4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Meshes/SM_Trash_01.fbx using Guid(2fae28d46879efb4e84dc9ec07c8e9c4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter)MaterialLocation.External is obsolete. External Material Location is no longer supported. (Assets/Low Poly Prison/Meshes/SM_Trash_01.fbx)
+ -> (Import Result ID: '74f3f621db448f29ed01797f1c02604d') in 0.0195847 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7fd9986ce98d2d12de50cc9d935827b9 DependenciesID=81a50964e0f43c12f69f67cad96e997c StaticDependenciesID=e05b37044207e4216b64e95d4a452beb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-126_comp_light.exr
+  importAddress: Guid(dca7988518cb0c149b8658829b49a50a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-126_comp_light.exr using Guid(dca7988518cb0c149b8658829b49a50a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8ecc7796031fce60baa81e0f7b0b0be3') in 0.0183124 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7d8fedd7604bbecd01848d8a13f830aa DependenciesID=ee70fa0e1fedd811a78f1937b8d90fd9 StaticDependenciesID=84d0c244c784c7808ad08c7874b84e6d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-114_comp_dir.png
+  importAddress: Guid(025a230f631f1e54f81a0ed3f2e66fe8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-114_comp_dir.png using Guid(025a230f631f1e54f81a0ed3f2e66fe8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '72dec8fafc90acc77a97ea90f6670a7d') in 0.0163582 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=47f544b6bb99686e481e147c492d6975 DependenciesID=cb10ddb321e2d9b95dcb8c4dc2ed7750 StaticDependenciesID=141ac8f1e90b216ecbf2a8ae02caa8e9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_Bucket_01.prefab
+  importAddress: Guid(f4ffdbe36f728d14b9035cfa1ea2040d) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/Low Poly Prison/Prefabs/SM_Bucket_01.prefab using Guid(f4ffdbe36f728d14b9035cfa1ea2040d) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (Import Result ID: '37528254b180433a164a033d202806c0') in 0.0184688 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=708365690cacae730adfc111adb7835c DependenciesID=7864ae9f3d88d3769c35a733f175de89 StaticDependenciesID=735efc85d2b701bfdd5b7edf8c487df8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_Lamp_03.prefab
+  importAddress: Guid(803b86099094548499c12702c763e4a4) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b)
+Start importing Assets/Low Poly Prison/Prefabs/SM_Lamp_03.prefab using Guid(803b86099094548499c12702c763e4a4) Importer(2089858483,e11c23a36db5f54750b8cd40eac0985b) (ScriptedImporter) -> (Import Result ID: '6e8e2202cf2d61060c4b85cbebe14daf') in 0.0179596 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f3570b3a9df1e17b1f6a337b9f9ca27b DependenciesID=944da520371874d62bebf31ccfc43285 StaticDependenciesID=f545e256f04c0ef2624daa310b45f7f1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Low Poly Prison/Textures/T_Generic_Colors.psd
+  importAddress: Guid(2c5ca1c79a4cb5843aa428bfc613c07a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Textures/T_Generic_Colors.psd using Guid(2c5ca1c79a4cb5843aa428bfc613c07a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ca4a1e6f82bfbfea24a0968074a8cfa9') in 0.0176678 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=104f46a763a62405529cd0f429c5fd8b DependenciesID=2b7a914abd2a4c5d56a73a23670747ce StaticDependenciesID=b562767537b349b78383365b476ac8f4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Low Poly Prison/Meshes/SM_Bed_02.fbx
+  importAddress: Guid(2d1c03688ee204145bff4320ac90a6fa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Meshes/SM_Bed_02.fbx using Guid(2d1c03688ee204145bff4320ac90a6fa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter)MaterialLocation.External is obsolete. External Material Location is no longer supported. (Assets/Low Poly Prison/Meshes/SM_Bed_02.fbx)
+ -> (Import Result ID: '5a675fbd1d3553e4282721ad7afbe241') in 0.0200163 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b20f5ef0a8e05c0a1acb9f8d17b66721 DependenciesID=e4df7dab02318658ed12ec6690d36ea8 StaticDependenciesID=4a752693f56c90c69f85c641b8a108eb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-106_comp_dir.png
+  importAddress: Guid(94f53389d0a789e4b8a1dbd94bad43ff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-106_comp_dir.png using Guid(94f53389d0a789e4b8a1dbd94bad43ff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '41f880b7deba0968564896a44225cbf1') in 0.0165467 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cb3ca5f5ad4ddafd386affcd81afcda8 DependenciesID=3c841bb9a1aeb291cdf03ca26e15aeb4 StaticDependenciesID=58f363647e29edb3821763d15d6ca041 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-166_comp_light.exr
+  importAddress: Guid(27657428adbdc2d43b13556d85cfd55f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-166_comp_light.exr using Guid(27657428adbdc2d43b13556d85cfd55f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '49cef79a3418e7a716f31c639aeffa9f') in 0.015503 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ac08bc71bcc8316866ee12a8a28ef304 DependenciesID=609b846031f8a7c1d51af0366685d1f9 StaticDependenciesID=176c60a57674318cfc494da105da6ad5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Low Poly Prison/Meshes/SM_Chairs_02.fbx
+  importAddress: Guid(7043725cce985494e89d4121c93bfa32) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Meshes/SM_Chairs_02.fbx using Guid(7043725cce985494e89d4121c93bfa32) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter)MaterialLocation.External is obsolete. External Material Location is no longer supported. (Assets/Low Poly Prison/Meshes/SM_Chairs_02.fbx)
+ -> (Import Result ID: 'bcfbf76d39a10e654cd305f6d300f6a5') in 0.0218743 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0abb0b7a38dad3632e224cd145034ffb DependenciesID=92badd954773d362feeeb0a0ad25507d StaticDependenciesID=ff9f1e00134c7ab51d85c7532c7ca90f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-127_comp_light.exr
+  importAddress: Guid(349e057a0b3501441a44749c7ae34128) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-127_comp_light.exr using Guid(349e057a0b3501441a44749c7ae34128) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '37c0235bf43923cc39b8fc190c0432d3') in 0.0174926 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e6101561c7c9b656a87cf4619c7ebbf6 DependenciesID=497e27c12dd07c860912b154d8a386f0 StaticDependenciesID=19a94788cfbe05eab667006ad592e78d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-151_comp_dir.png
+  importAddress: Guid(7004dacca4fe7164fb2376694d3f09c5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-151_comp_dir.png using Guid(7004dacca4fe7164fb2376694d3f09c5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'fdeecf1ef5f257e8c45b8b1397be21ba') in 0.014684 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=46e023a954aa3e7b49dbaa1c9b260222 DependenciesID=0e6b783a6e66c64253e1c23b761937f3 StaticDependenciesID=54ca0c36753998581a42eb75b6a0dc19 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Low Poly Prison/Maps/Demo1/Lightmap-51_comp_dir.png
+  importAddress: Guid(ce4bd53e10bc0d34ab6ebcfe5e9f114f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Demo1/Lightmap-51_comp_dir.png using Guid(ce4bd53e10bc0d34ab6ebcfe5e9f114f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'bd5a8dad100ecd1a196c2c9dd6af29f8') in 0.0168871 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=174a6a52e375a1f5dba604c0268b83d1 DependenciesID=46ed35d1a6ac6c4541bf894fb2af4e92 StaticDependenciesID=e6c65d0136be92dfe744ad723f4f50c8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.430317 seconds.
+  path: Assets/Low Poly Prison/Maps/Overview.unity
+  importAddress: Guid(138f9465b9cb98c41b7ebe6581b1cbd8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Maps/Overview.unity using Guid(138f9465b9cb98c41b7ebe6581b1cbd8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5908d61a79e5e7d7da8869d23bc34ec7') in 0.0187543 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=05b7bf8e87e8f9dc731aee4da75cfa28 DependenciesID=a39d214bb8440960efe21b18199f7bb9 StaticDependenciesID=2942b0caa3fcc3257645a3f6e950a363 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_Airing_01.prefab
+  importAddress: Guid(9d87e62953900c64a872e5bf780b5957) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Prefabs/SM_Airing_01.prefab using Guid(9d87e62953900c64a872e5bf780b5957) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '28db888173003f57897686604b28d2f4') in 0.0171949 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d12efbb45e9bacdf9d9eec0fab221582 DependenciesID=778df219327ae20ed25c7abfdb02fe2a StaticDependenciesID=c32eccddb93387ad47eb6b2f976c16d9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_Rack_02.prefab
+  importAddress: Guid(a079152779581554a9f01fe864705594) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Prefabs/SM_Rack_02.prefab using Guid(a079152779581554a9f01fe864705594) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8a4c9fcfb8fb8d4915ae8c35c9b01225') in 0.0143921 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1e453985b138b6132f78a1c80c87ad29 DependenciesID=e28eb7f617ec820e1bc8b10e12473b11 StaticDependenciesID=2f02f738fa1abb3b2ab6e5295fc2b073 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 13
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_TV_02.prefab
+  importAddress: Guid(77704fbb5289d4c4b985a8fcafd2ba8c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Prefabs/SM_TV_02.prefab using Guid(77704fbb5289d4c4b985a8fcafd2ba8c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b6fd8ad6158246e1e3eaf8281d244983') in 0.0150581 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=da117023294ad0e147e9385fb4142f63 DependenciesID=b1fbde8806a5c79457f37452e2ed89ed StaticDependenciesID=3ff11730a5dce684094f7e41fcdda496 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_Tel_01.prefab
+  importAddress: Guid(97e05331d6d59604a9a106b485fa68ff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Prefabs/SM_Tel_01.prefab using Guid(97e05331d6d59604a9a106b485fa68ff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd6af90edb5fde50b60b6033ae5f2deff') in 0.0144543 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e28dc7f64e245c666e2da559ab9ec7c2 DependenciesID=1019cd58ac37edf4bf610e369e986997 StaticDependenciesID=19a2fd4a6a0f4119fc262bcf0f799fbe 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_Airing_200.prefab
+  importAddress: Guid(2407307a548f9384299e400e5e944f2b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Prefabs/SM_Airing_200.prefab using Guid(2407307a548f9384299e400e5e944f2b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c356c07e1fad2112ce362e216f0af317') in 0.0144474 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=50192cd85edeba50e3e313eeae7cf32d DependenciesID=5cf2b853ee5be4110e69532acbb4e493 StaticDependenciesID=5cc4b76dfd0d6749208c9b70146fb573 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_Lamp_02.prefab
+  importAddress: Guid(7552f7994a9687742b329053af2afd57) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Prefabs/SM_Lamp_02.prefab using Guid(7552f7994a9687742b329053af2afd57) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3bd2db4077e0361175724e14c47c032a') in 0.0151076 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5940fb80be9ee89bac9d2c029b666a5b DependenciesID=ed170acf5ed497f749507bc6bff3f086 StaticDependenciesID=884ed67297d4fd64aa34b345055ff743 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_Shower_02.prefab
+  importAddress: Guid(ee7ba89992b7508458388a4940a35965) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Prefabs/SM_Shower_02.prefab using Guid(ee7ba89992b7508458388a4940a35965) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f1d7cf8c9b7356f84877786a66ef07e4') in 0.013415 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0bbd6c59daa9c159f5660d187f7e24db DependenciesID=0dfc8019f9b1d23f39cf7886962b804e StaticDependenciesID=84225d37cb340ff14538d1653b8cb579 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_Crossbar_01.prefab
+  importAddress: Guid(7d10d635741e49444886145dd13b3cfb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Prefabs/SM_Crossbar_01.prefab using Guid(7d10d635741e49444886145dd13b3cfb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '68c6b66ed2df0c08e10493a533c9c0ab') in 0.0142345 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=742e1f3005e6a3d2c3bbd2cf6439b727 DependenciesID=417ecf8e961637adef6d22a0ab5e69a4 StaticDependenciesID=af14619b39a77f572f1e107141301c39 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_Rack_01.prefab
+  importAddress: Guid(8218c9024c3345a48b809230d20913b1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Prefabs/SM_Rack_01.prefab using Guid(8218c9024c3345a48b809230d20913b1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '847b90edb044aa6e6b2aa490a0e362c1') in 0.0151247 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f80fd82d3f89b9ac53707207546e670d DependenciesID=0ee7b505b4a536c0f6151350844c0e2b StaticDependenciesID=a614efe003e08f4273de73fcf845ccfc 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 12
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_Trash_01.prefab
+  importAddress: Guid(d92f6657a1531ea4aa85fd1333e7119b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Prefabs/SM_Trash_01.prefab using Guid(d92f6657a1531ea4aa85fd1333e7119b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '817033f9fb21d9b0d3df9111815b9ccf') in 0.016391 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ef15922f80eac57fc27be4e11ffd3453 DependenciesID=00b8de4333450474eec38416b85a14ec StaticDependenciesID=f584a1c1a220253dea44e0b1afabd121 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_Pancakes_01.prefab
+  importAddress: Guid(57317d16377198b45a2854695c855b97) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Prefabs/SM_Pancakes_01.prefab using Guid(57317d16377198b45a2854695c855b97) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4cd0f0f49a2a8c9e0a2c8d9aba6bb1a4') in 0.0137955 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8e420abaf06a5651545e2b2d87634471 DependenciesID=22fde6bd624a6a4f8b437fa52f6b9d49 StaticDependenciesID=54bcb0dc5f4c53c7d5b70da63d013fa3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000109 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_Flower_A1.prefab
+  importAddress: Guid(d32beb9969ea4e14fb022f574a59aeed) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Prefabs/SM_Flower_A1.prefab using Guid(d32beb9969ea4e14fb022f574a59aeed) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'fa1900e67035ce929b7e8bfc297751a3') in 0.0160618 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=07048d1cc7f1cfca9117c4e723af5569 DependenciesID=be2c967ccbd64b54b270e54782f81e77 StaticDependenciesID=d5c4f941ecbe6a7ea465ec3b0043818b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_Bed_02.prefab
+  importAddress: Guid(24177a59bc1fe524491b84105391bb35) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Prefabs/SM_Bed_02.prefab using Guid(24177a59bc1fe524491b84105391bb35) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8d24af3572fb125af0ee7d7922005d8f') in 0.0147475 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=73b7e9f49da68984d2690539430f104a DependenciesID=dcfc5865aaefd7f8b7b2b435d19a6e83 StaticDependenciesID=449b976115dcb9f26f0a4f1fed43498a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_Wall_Window_B_400.prefab
+  importAddress: Guid(e80ec0c540f044944b22da785f89d14b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Prefabs/SM_Wall_Window_B_400.prefab using Guid(e80ec0c540f044944b22da785f89d14b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0c9a561e2fd1558b9d6998dcf4175123') in 0.0170418 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7a9f895dbe71ff9cf52c352b47d64727 DependenciesID=27f5f3bf5edb7dc6ed0e8292106d1aa4 StaticDependenciesID=98a02d7eab134733ca52f254d86ca9c4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_Lamp_01.prefab
+  importAddress: Guid(85d4fd5bd46462f4caa9433aa3d2600f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Prefabs/SM_Lamp_01.prefab using Guid(85d4fd5bd46462f4caa9433aa3d2600f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f7a6db9d3bae93e82797ce94d1145866') in 0.017163 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=963f0442b9a2d58e57e073331949330b DependenciesID=96ab4a4331bd9bb7840543ef4b1be193 StaticDependenciesID=415e908cce3b96dbc195a766a72f0da3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_Ground_200_100.prefab
+  importAddress: Guid(20d23d1c7d3593041af860e32a44d96a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Prefabs/SM_Ground_200_100.prefab using Guid(20d23d1c7d3593041af860e32a44d96a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8c2bce0cc7ab7efd31a98850015708ee') in 0.015434 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=be0c9bdf88d2bc35933a60160020ffc1 DependenciesID=87d393c3d1f670fa9d45eced0445f94f StaticDependenciesID=452aa1142fd4de681b19b24cc3b25ce9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_DoorFrame_A2_600.prefab
+  importAddress: Guid(57a7cb14bc20c3a458f1381c9ba42c67) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Prefabs/SM_DoorFrame_A2_600.prefab using Guid(57a7cb14bc20c3a458f1381c9ba42c67) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0c9ac220d690056e1235aa77c299585c') in 0.0177572 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1567e05fa58167a704a032ab91ecff03 DependenciesID=f4e82722f9573ad8273bf77eb24c324e StaticDependenciesID=e21c3c2f1eb9fb268abec0626672aaa0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_Wall_800.prefab
+  importAddress: Guid(75706a7a60073e34b99a4b44b254c08f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Prefabs/SM_Wall_800.prefab using Guid(75706a7a60073e34b99a4b44b254c08f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7387f026046fcef4437058fbe3c4cdc2') in 0.0165515 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=12f0aa77d96c735bdef6198ab6e36677 DependenciesID=716a34b96b13f0b9602d488b6cec63cb StaticDependenciesID=34db4608f23faf3043352a6a38e85e46 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 13
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_DoorFrame_A2_200.prefab
+  importAddress: Guid(ecdcfb33843772e4f8bf4163265d039c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Prefabs/SM_DoorFrame_A2_200.prefab using Guid(ecdcfb33843772e4f8bf4163265d039c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '979067bf2940e009810ccd451216cb3d') in 0.0203779 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c77e3c9044c84c685ce440056f3df02f DependenciesID=a30a1bab46873d94ceeabb98c574111c StaticDependenciesID=4fd66fe85c02e06d9121698cf07a4cb6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_Cup_01.prefab
+  importAddress: Guid(04a1698bff89ce04b8dce8bee7e91e77) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Prefabs/SM_Cup_01.prefab using Guid(04a1698bff89ce04b8dce8bee7e91e77) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f15c192b9ab3d2369451ea7bae4ce3f1') in 0.0147135 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8fd1b4c683ae0ce52aa24258c9cd1349 DependenciesID=2f1006329ca887ddb96f85ccbebd9b0d StaticDependenciesID=0622c9d0dc7493e579374b6ff0b2f458 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_Crossbar_02.prefab
+  importAddress: Guid(43dd46967ec6ac14891362c6521a1484) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Prefabs/SM_Crossbar_02.prefab using Guid(43dd46967ec6ac14891362c6521a1484) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0f8413fc8ccc8196cfa755adec78086b') in 0.0162841 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=18d650b777389b99fd0815400d6cf82c DependenciesID=25b4f6b975fda787259d99296fe31099 StaticDependenciesID=5d8d959e0ca3c8c9b9516f53a4d201d9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_Table_01.prefab
+  importAddress: Guid(2d39342557b7ff74e97b482da89771f8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Prefabs/SM_Table_01.prefab using Guid(2d39342557b7ff74e97b482da89771f8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a277dd98a03b4a6a2d5b7c50c76fa6a4') in 0.0147208 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=91505d7ab7ccebe0988cc3c782ed5ba3 DependenciesID=88bdb33c385027da124034edbe72f3ee StaticDependenciesID=7622340cc9debaec74a87f7b1c1ef4f5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_Pear_01.prefab
+  importAddress: Guid(1f22db37d53cb584a95c66069f7e3a55) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Prefabs/SM_Pear_01.prefab using Guid(1f22db37d53cb584a95c66069f7e3a55) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b394f24c31a06fb6015446bae3041d96') in 0.0165576 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d58491b538b5a8c4564c793897704e66 DependenciesID=34ceb3a79f881e92ac2910929c638392 StaticDependenciesID=1a48a76fa7c60a937b416f3cddec32d0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_Frig_02.prefab
+  importAddress: Guid(2e27ed3cce92776469f9ce9bb55cdec2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Prefabs/SM_Frig_02.prefab using Guid(2e27ed3cce92776469f9ce9bb55cdec2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'beda800f8ca318f2ce2ef29ccddc1093') in 0.0162859 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=79921987e7bd54309ab16ceab763e125 DependenciesID=c82c3f873dc5cd8957c17c3c48410292 StaticDependenciesID=97f6024ad4e773ceb6ea8b3bae4603cd 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Low Poly Prison/Prefabs/SM_Board_01.prefab
+  importAddress: Guid(2f9f3fbed917b6140b1915b75c87c7df) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Prefabs/SM_Board_01.prefab using Guid(2f9f3fbed917b6140b1915b75c87c7df) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3de25c7e7faf4eddec934bb4021901fa') in 0.0181621 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=da88ba99a2d1f466cf9b1ee16c199ec7 DependenciesID=676f1ead40bd6b4204601ac321ce8f02 StaticDependenciesID=d21732ca542af748ac6b8661f12fe6d3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 16.284416 seconds.
+  path: Assets/Low Poly Prison/Materials/T_Generic_Colors.mat
+  importAddress: Guid(59ef6a4179f9118459a748468c197bef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Materials/T_Generic_Colors.mat using Guid(59ef6a4179f9118459a748468c197bef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2334b429df9fb486fedb2d2e78623cb8') in 0.0280289 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6ab6a9c2d2eeb5bf2b238b9828285b8c DependenciesID=cb65772809b40f0fdf6f05c149b14c96 StaticDependenciesID=0a3f3b016098c7ba324514394a57f04e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Low Poly Prison/Materials/Color.mat
+  importAddress: Guid(796d126e0f08e9d40bdf8f32faeef3de) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Materials/Color.mat using Guid(796d126e0f08e9d40bdf8f32faeef3de) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '114422da0c82246ae34b2c19e3cb903c') in 0.0133052 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d86f5cace258beeeb2550f35f983f316 DependenciesID=bee9d7b2c387fefbfb4946a9de45b1e2 StaticDependenciesID=9cd27bef5a9de34a178b8a8bbff0f6fd 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Low Poly Prison/Materials/Wall_Yellow_A.mat
+  importAddress: Guid(4c0f9efe506e4d4419ab8b8561ba4c59) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Materials/Wall_Yellow_A.mat using Guid(4c0f9efe506e4d4419ab8b8561ba4c59) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd1bbd9cc3551ca9bfedf1dadec820c3d') in 0.0158326 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=40b108a4646b2a33a765b4dc1b91dede DependenciesID=1a707a7ebebab89a8071b2c1b354bad5 StaticDependenciesID=6f63c826fdcfe697bb96847dba1e19c6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Low Poly Prison/Materials/Wall_Green_A.mat
+  importAddress: Guid(4ce830890a625b5449cb8938cc7258b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Materials/Wall_Green_A.mat using Guid(4ce830890a625b5449cb8938cc7258b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4c0b79570186e87f628acc42a7d2effa') in 0.0146734 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3a72bf7687abbac5e96218daabdcbf6f DependenciesID=f5bea9f2487fbeda9daf8857e70380f0 StaticDependenciesID=23c12fd4d83602b2f29c102ae10614ab 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Low Poly Prison/Materials/Wall_Grey_A.mat
+  importAddress: Guid(fa90b14ad367f454fa2f9c4b10f016f7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Materials/Wall_Grey_A.mat using Guid(fa90b14ad367f454fa2f9c4b10f016f7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9cdee79e8c3fe3a09e5981864f87fecf') in 0.0188812 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ec01a95aedd732478c54d91d89417889 DependenciesID=f0a0ae443edff3d71055fad3fbe6cbb5 StaticDependenciesID=33b624ff1ec5799d23a6aa8ac8750495 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Low Poly Prison/Materials/Wall_Grey_B.mat
+  importAddress: Guid(3a7acf215a04b164982b53e672b21dbb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Materials/Wall_Grey_B.mat using Guid(3a7acf215a04b164982b53e672b21dbb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '108c8e13d0ed87959b05805fb20584a1') in 0.0133594 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2d21da22ef6cae388c474e5dcf414c03 DependenciesID=b045c69ad532dabd033042ce778ec127 StaticDependenciesID=9ea9d66cdd5aaec8a4ac1e83593ea6a6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Low Poly Prison/Materials/T_Generic_Colors 3.mat
+  importAddress: Guid(54ecc3b63b15b824fafad331bcf61fe1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Low Poly Prison/Materials/T_Generic_Colors 3.mat using Guid(54ecc3b63b15b824fafad331bcf61fe1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e3d5d5e662ffee55699b7c76ed67a28b') in 0.0182394 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=549813d0d85973c51a71f5c5c01d4739 DependenciesID=0258a99b9bc2f8fa6a8191b31e67dcb1 StaticDependenciesID=f8e28905b0d3cf899ee6954aa5c256a1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Prepare
 Begin MonoManager ReloadAssembly
 [Licensing::Client] Successfully resolved entitlement details
 Assembly Assembly-CSharp-Editor-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor-firstpass.dll not valid. Loading of assembly skipped.
@@ -199,166 +1026,195 @@ Assembly Unity.UnifiedRayTracing.Editor.Tests.dll at Library/ScriptAssemblies/Un
 Assembly UnityEditor.UI.Common.Tests.dll at Library/ScriptAssemblies/UnityEditor.UI.Common.Tests.dll not valid. Loading of assembly skipped.
 Assembly UnityEditor.UI.EditorTests.dll at Library/ScriptAssemblies/UnityEditor.UI.EditorTests.dll not valid. Loading of assembly skipped.
 Assembly UnityEngine.UI.Tests.dll at Library/ScriptAssemblies/UnityEngine.UI.Tests.dll not valid. Loading of assembly skipped.
-DirectoryNotFoundException: Could not find a part of the path "C:\Users\008027372\OneDrive - New England Institute of Technology\Desktop\myprojects\Unity2FinalProject\Library\PackageCache\com.unity.collections@5b6ebd78ccc0\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <f713e1c3c5f545ce9b1df47230f4f853>:0 
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <f713e1c3c5f545ce9b1df47230f4f853>:0 
-  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
-  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00043] in <b2eb3a993ec44b92abc19c05010e7fa0>:0 
-  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00006] in <b2eb3a993ec44b92abc19c05010e7fa0>:0 
-
-Refreshing native plugins compatible for Editor in 2.74 ms, found 4 plugins.
-Native extension for Android target not found
 Native extension for WindowsStandalone target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
-Refreshing native plugins compatible for Editor in 3.39 ms, found 4 plugins.
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 [MODES] ModeService[none].Initialize
 [MODES] ModeService[none].LoadModes
-[MODES] Loading mode Default (0) for mode-current-id-UnityIIFinalProject
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.676 seconds
-Domain Reload Profiling: 1520ms
-	BeginReloadAssembly (206ms)
+- Finished resetting the current domain, in  0.650 seconds
+Domain Reload Profiling: 1365ms
+	BeginReloadAssembly (202ms)
 		DisableScriptedObjects (5ms)
-		CreateAndSetChildDomain (30ms)
-	RebuildCommonClasses (35ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (121ms)
-	LoadAllAssembliesAndSetupDomain (472ms)
-		LoadAssemblies (371ms)
-		AnalyzeDomain (221ms)
-			TypeCache.Refresh (150ms)
-				TypeCache.ScanAssembly (128ms)
-			BuildScriptInfoCaches (63ms)
-			ResolveRequiredComponents (7ms)
-	FinalizeReload (676ms)
+		CreateAndSetChildDomain (53ms)
+	RebuildCommonClasses (31ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (53ms)
+	LoadAllAssembliesAndSetupDomain (417ms)
+		LoadAssemblies (336ms)
+		AnalyzeDomain (160ms)
+			TypeCache.Refresh (5ms)
+			BuildScriptInfoCaches (144ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (651ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (9ms)
-			BeforeProcessingInitializeOnLoad (108ms)
-			ProcessInitializeOnLoadAttributes (262ms)
-			ProcessInitializeOnLoadMethodAttributes (90ms)
-			AfterProcessingInitializeOnLoad (7ms)
-		AwakeInstancesAfterBackupRestoration (13ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.10 seconds
-Refreshing native plugins compatible for Editor in 4.22 ms, found 4 plugins.
+			BeforeProcessingInitializeOnLoad (128ms)
+			ProcessInitializeOnLoadAttributes (268ms)
+			ProcessInitializeOnLoadMethodAttributes (91ms)
+			AfterProcessingInitializeOnLoad (6ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
 Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6932 unused Assets / (5.8 MB). Loaded Objects now: 7773.
-Memory consumption went from 166.1 MB to 160.4 MB.
-Total: 9.741200 ms (FindLiveObjects: 1.253200 ms CreateObjectMapping: 0.824000 ms MarkObjects: 4.596800 ms  DeleteObjects: 3.064700 ms)
+Unloading 6929 unused Assets / (5.5 MB). Loaded Objects now: 7792.
+Memory consumption went from 168.0 MB to 162.5 MB.
+Total: 8.848900 ms (FindLiveObjects: 0.798000 ms CreateObjectMapping: 0.312600 ms MarkObjects: 5.116600 ms  DeleteObjects: 2.620300 ms)
 
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+Assembly Assembly-CSharp-Editor-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor-firstpass.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-firstpass.dll not valid. Loading of assembly skipped.
+Assembly DocCodeExamples.dll at Library/ScriptAssemblies/DocCodeExamples.dll not valid. Loading of assembly skipped.
+Assembly TestNewCustomAssembly.dll at Library/ScriptAssemblies/TestNewCustomAssembly.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.BurstCompatibilityGen.dll at Library/ScriptAssemblies/Unity.Collections.BurstCompatibilityGen.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.DocCodeSamples.dll at Library/ScriptAssemblies/Unity.Collections.DocCodeSamples.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.PerformanceTests.dll at Library/ScriptAssemblies/Unity.Collections.PerformanceTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.dll at Library/ScriptAssemblies/Unity.Collections.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.Playmode.dll at Library/ScriptAssemblies/Unity.Collections.Tests.Playmode.dll not valid. Loading of assembly skipped.
+Assembly Unity.InputSystem.IntegrationTests.dll at Library/ScriptAssemblies/Unity.InputSystem.IntegrationTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Mathematics.Tests.dll at Library/ScriptAssemblies/Unity.Mathematics.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Editor.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Nuget.Mono-Cecil.dll at Library/ScriptAssemblies/Unity.Nuget.Mono-Cecil.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Config.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Config.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Searcher.EditorTests.dll at Library/ScriptAssemblies/Unity.Searcher.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Settings.Tests.dll at Library/ScriptAssemblies/Unity.Settings.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.ShaderGraph.Editor.Tests.dll at Library/ScriptAssemblies/Unity.ShaderGraph.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Editor.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.UnifiedRayTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.UnifiedRayTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.Common.Tests.dll at Library/ScriptAssemblies/UnityEditor.UI.Common.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.EditorTests.dll at Library/ScriptAssemblies/UnityEditor.UI.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.UI.Tests.dll at Library/ScriptAssemblies/UnityEngine.UI.Tests.dll not valid. Loading of assembly skipped.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.630 seconds
+Domain Reload Profiling: 1320ms
+	BeginReloadAssembly (191ms)
+		DisableScriptedObjects (5ms)
+		CreateAndSetChildDomain (49ms)
+	RebuildCommonClasses (29ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (55ms)
+	LoadAllAssembliesAndSetupDomain (405ms)
+		LoadAssemblies (315ms)
+		AnalyzeDomain (167ms)
+			TypeCache.Refresh (5ms)
+			BuildScriptInfoCaches (152ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (630ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (134ms)
+			ProcessInitializeOnLoadAttributes (249ms)
+			ProcessInitializeOnLoadMethodAttributes (91ms)
+			AfterProcessingInitializeOnLoad (6ms)
+		AwakeInstancesAfterBackupRestoration (13ms)
+Refreshing native plugins compatible for Editor in 2.27 ms, found 4 plugins.
+Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6928 unused Assets / (5.9 MB). Loaded Objects now: 7795.
+Memory consumption went from 171.4 MB to 165.5 MB.
+Total: 8.482500 ms (FindLiveObjects: 0.781700 ms CreateObjectMapping: 0.361800 ms MarkObjects: 4.469200 ms  DeleteObjects: 2.868300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
 ========================================================================
 Received Import Request.
-  Time since last request: 556516.143307 seconds.
-  path: Assets/Scripts/PlayerHealth.cs
-  importAddress: Guid(fcdd741dc6b033f4799ac62a45311e6c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scripts/PlayerHealth.cs using Guid(fcdd741dc6b033f4799ac62a45311e6c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6cfa6c7fef38afdcaffa2c8d4b1ab0b8') in 0.0617648 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d64a1f20cd267761f3a7ac7005bb4b9b DependenciesID=75c955bb81f71d85835743fa41794380 StaticDependenciesID=2ea60f9c12ee1644b7dbb0a8eaeda1a3 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+  Time since last request: 1225.289174 seconds.
+  path: Assets/Low Poly Prison/Meshes/SM_Door_B2_Right.fbx
+  importAddress: Guid(33d32dd2305e2234bb418ecfc14ff03d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Low Poly Prison/Meshes/SM_Door_B2_Right.fbx using Guid(33d32dd2305e2234bb418ecfc14ff03d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter)MaterialLocation.External is obsolete. External Material Location is no longer supported. (Assets/Low Poly Prison/Meshes/SM_Door_B2_Right.fbx)
+ -> (Import Result ID: '8c4d3d22f650e8d3156eb4081dd5a42a') in 0.4919458 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fd619a7db7ba5378b19130abb3d92ffc DependenciesID=141f9d841cc31a6819ec204be9552ce4 StaticDependenciesID=352e9cd3ace0bf2a927ec17f45cad7ab 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 12
 
 ========================================================================
-Received Import Request.
-  Time since last request: 0.000036 seconds.
-  path: Assets/Scenes/PlatformingRoom.unity
-  importAddress: Guid(b62ae8ee00bd51b40b7274bb0036eec3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scenes/PlatformingRoom.unity using Guid(b62ae8ee00bd51b40b7274bb0036eec3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '32bbaa1ad023486e2c3cc9d7e9a0dc33') in 0.0080207 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=14afc7fbf3bc143a30bd2e738f69845b DependenciesID=c1ac135ff40c3e85a491b30de87c51dc StaticDependenciesID=6c7d02370145cb12b54c26c83d9c550b 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+Assembly Assembly-CSharp-Editor-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor-firstpass.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-firstpass.dll not valid. Loading of assembly skipped.
+Assembly DocCodeExamples.dll at Library/ScriptAssemblies/DocCodeExamples.dll not valid. Loading of assembly skipped.
+Assembly TestNewCustomAssembly.dll at Library/ScriptAssemblies/TestNewCustomAssembly.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.BurstCompatibilityGen.dll at Library/ScriptAssemblies/Unity.Collections.BurstCompatibilityGen.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.DocCodeSamples.dll at Library/ScriptAssemblies/Unity.Collections.DocCodeSamples.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.PerformanceTests.dll at Library/ScriptAssemblies/Unity.Collections.PerformanceTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.dll at Library/ScriptAssemblies/Unity.Collections.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.Playmode.dll at Library/ScriptAssemblies/Unity.Collections.Tests.Playmode.dll not valid. Loading of assembly skipped.
+Assembly Unity.InputSystem.IntegrationTests.dll at Library/ScriptAssemblies/Unity.InputSystem.IntegrationTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Mathematics.Tests.dll at Library/ScriptAssemblies/Unity.Mathematics.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Editor.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Nuget.Mono-Cecil.dll at Library/ScriptAssemblies/Unity.Nuget.Mono-Cecil.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Config.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Config.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Searcher.EditorTests.dll at Library/ScriptAssemblies/Unity.Searcher.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Settings.Tests.dll at Library/ScriptAssemblies/Unity.Settings.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.ShaderGraph.Editor.Tests.dll at Library/ScriptAssemblies/Unity.ShaderGraph.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Editor.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.UnifiedRayTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.UnifiedRayTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.Common.Tests.dll at Library/ScriptAssemblies/UnityEditor.UI.Common.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.EditorTests.dll at Library/ScriptAssemblies/UnityEditor.UI.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.UI.Tests.dll at Library/ScriptAssemblies/UnityEngine.UI.Tests.dll not valid. Loading of assembly skipped.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.637 seconds
+Domain Reload Profiling: 1363ms
+	BeginReloadAssembly (219ms)
+		DisableScriptedObjects (18ms)
+		CreateAndSetChildDomain (56ms)
+	RebuildCommonClasses (31ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (57ms)
+	LoadAllAssembliesAndSetupDomain (408ms)
+		LoadAssemblies (327ms)
+		AnalyzeDomain (163ms)
+			TypeCache.Refresh (5ms)
+			BuildScriptInfoCaches (148ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (637ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (126ms)
+			ProcessInitializeOnLoadAttributes (257ms)
+			ProcessInitializeOnLoadMethodAttributes (84ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6929 unused Assets / (5.7 MB). Loaded Objects now: 7831.
+Memory consumption went from 174.4 MB to 168.7 MB.
+Total: 10.611100 ms (FindLiveObjects: 0.801300 ms CreateObjectMapping: 0.370400 ms MarkObjects: 6.470600 ms  DeleteObjects: 2.966900 ms)
 
-========================================================================
-Received Import Request.
-  Time since last request: 0.000037 seconds.
-  path: Assets/Prefabs/Ladder.prefab
-  importAddress: Guid(171163c4d3d47f94d968d553818d4e96) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prefabs/Ladder.prefab using Guid(171163c4d3d47f94d968d553818d4e96) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '820be4132d4a79a5c3fc4597a57d46e6') in 0.043367 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b87fd9c2879e80e07098b4acf0413312 DependenciesID=31c82676e6bf346b268431f02c544a00 StaticDependenciesID=42aac8e68afce4c9b6882e4e119b9929 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000027 seconds.
-  path: Assets/Prefabs/Player.prefab
-  importAddress: Guid(075d05b131fba9140a252c2c711b02c1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prefabs/Player.prefab using Guid(075d05b131fba9140a252c2c711b02c1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'daed9206810944da4d9fb25839f04477') in 0.4125118 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7ed513ee4dd568e8017e04c09992b7bc DependenciesID=3e2b1a1a6e9e61a6f70c39c1d09ba490 StaticDependenciesID=c9e5d1fc9db5d0cf2e6fa5ded086a23d 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 22
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Scripts/EnemyHealth.cs
-  importAddress: Guid(6e87534dc54c9ee4eab21062bbefd62c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scripts/EnemyHealth.cs using Guid(6e87534dc54c9ee4eab21062bbefd62c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3e34b3038b2525c0011d0986dc416721') in 0.0045207 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8033dd7ac454cb7c92f26c9d9a687eb9 DependenciesID=a040a6f26180b68e06e84cc8e9d9af77 StaticDependenciesID=1affd39405ba7c32092a044dc4217aea 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000029 seconds.
-  path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader
-  importAddress: Guid(a02a7d8c237544f1962732b55a9aebf1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader using Guid(a02a7d8c237544f1962732b55a9aebf1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '752596fce5409b5cff832d0063fe35b6') in 0.0087186 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cd7de501e4d6767ff918249dac4d4977 DependenciesID=c452bd75f4ec029988d3f70f516d0b7b StaticDependenciesID=969200a4c3c4cdadd3d181d5de83248a 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader
-  importAddress: Guid(14eb328de4b8eb245bb7cea29e4ac00b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader using Guid(14eb328de4b8eb245bb7cea29e4ac00b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '12d81627364f10b0043c4fb269d0f820') in 0.0058636 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9e5099630481e494fd6badf5366a8f88 DependenciesID=2efb68fd98c0083d1817dd04a0d6a2fe StaticDependenciesID=ec322096d2ce7047e3adf5f4d58ae6e2 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/TextMesh Pro/Resources/Style Sheets
-  importAddress: Guid(4aecb92fff08436c8303b10eab8da368) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/TextMesh Pro/Resources/Style Sheets using Guid(4aecb92fff08436c8303b10eab8da368) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '77d01ecd52a3be9489fb47d3eb109d49') in 0.0043327 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0e307937a08b36ef99e2efc316e83896 DependenciesID=c13543ed72f41b0b2df8df636f501af1 StaticDependenciesID=391f2ff200339c0cad336c15f56c6b10 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000016 seconds.
-  path: Assets/Scripts/LadderScript.cs
-  importAddress: Guid(a55c062129b82344e97992850868088c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scripts/LadderScript.cs using Guid(a55c062129b82344e97992850868088c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '80ac7340545a92a0370537eb8af8beb2') in 0.0054311 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1c1b875fb9ee8683dbd55e51b99dbd10 DependenciesID=db66fa2f83d718128a13a3d8570803c5 StaticDependenciesID=080c8694c16c32cf462dadc0bbe5ac23 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000025 seconds.
-  path: Assets/TextMesh Pro/Shaders/TMPro.cginc
-  importAddress: Guid(407bc68d299748449bbf7f48ee690f8d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/TextMesh Pro/Shaders/TMPro.cginc using Guid(407bc68d299748449bbf7f48ee690f8d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6c3415bbe9cc2feca587963a487226e0') in 0.0049372 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5101f3648bf8230678c25d9b9a3c46c8 DependenciesID=29cb3028dcac4b6b0ddfdcb8f51b9007 StaticDependenciesID=a1a4a75325b42230b52ed94138517a9d 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Prefabs/Platform.prefab
-  importAddress: Guid(656264e95e9777d498ed2b79391d1de0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prefabs/Platform.prefab using Guid(656264e95e9777d498ed2b79391d1de0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'eb73653b55479890ebe4debad5120401') in 0.0087339 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e4ea13f5c311f573794ed3bf8e115cf9 DependenciesID=40a2f43a352c0dc8918de747158f02cb StaticDependenciesID=9094e3fdb92fc36b6a05e8218e39fcbf 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt
-  importAddress: Guid(fade42e8bc714b018fac513c043d323b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt using Guid(fade42e8bc714b018fac513c043d323b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '18731e956880bde7581ff128d9070a72') in 0.0048006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d63529411b2649b109ce874100d8d3fa DependenciesID=1ddd06222cc58f11be1011d6e2dc7f1a StaticDependenciesID=61c782e1da5d1ad2f75307915ca7e1f2 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Prefabs/YellowBox.prefab
-  importAddress: Guid(948c3b4d90defd147b98178bccb73c8c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prefabs/YellowBox.prefab using Guid(948c3b4d90defd147b98178bccb73c8c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0a3f821c9c8cb0067dcd2472cb08e28b') in 0.0119427 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=81939ab74d13fede1598a404fa5d21c5 DependenciesID=b640e644a6e11f6698235657ecf14524 StaticDependenciesID=2ae97bc56bad3b25039f2d6d0cb77809 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
-
-Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
-AssetImportWorker is now disconnected from the server
-Process exiting
-Exiting without the bug reporter. Application will terminate with return code 0
+Prepare: number of updated asset objects reloaded= 0
