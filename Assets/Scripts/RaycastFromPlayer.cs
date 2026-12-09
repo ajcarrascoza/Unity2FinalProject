@@ -19,15 +19,9 @@ public class RaycastFromPlayer : MonoBehaviour
     bool doorUnlocked = false;
     MeshRenderer hitObj;
     public GameObject messageBox;
-    public GameObject cellDoor;
 
-    public GameObject mazeDoorButton;
-    public Animator leftMazeDoor;
-    public Animator rightMazeDoor;
-    bool mazeDoorUnlocked = false;
-    bool guardsBeaten = false;
-
-
+    
+    
 
     // Start is called before the first frame update
     void Start()
@@ -52,17 +46,6 @@ public class RaycastFromPlayer : MonoBehaviour
             doorUnlocked = false;
         }
 
-        if (guardsBeaten)
-        {
-            mazeDoorButton.GetComponent<Renderer>().material.color = Color.green;
-            mazeDoorUnlocked = true;
-        }
-        else
-        {
-            mazeDoorButton.GetComponent<Renderer>().material.color = Color.red;
-            mazeDoorUnlocked = false;
-        }
-
         // Clear the previous highlight and prompt.
         if (hitObj != null)
         {
@@ -83,9 +66,6 @@ public class RaycastFromPlayer : MonoBehaviour
 
             bool canUseDoor = hit.collider.CompareTag("DoorButton")
                               && doorUnlocked;
-
-            bool canUseButton = hit.collider.CompareTag("Cell");
-                              
 
             if (canPickUp || canUseDoor)
             {
@@ -141,24 +121,6 @@ public class RaycastFromPlayer : MonoBehaviour
                 {
                     leftDoor.SetTrigger("OpenDoor");
                     rightDoor.SetTrigger("OpenDoor");
-                }
-
-                if (hit.collider.CompareTag("DoorButton") && doorUnlocked)
-                {
-                    leftMazeDoor.SetTrigger("OpenDoor");
-                    rightMazeDoor.SetTrigger("OpenDoor");
-                }
-
-                if (hit.collider.CompareTag("Cell"))
-                {
-                    Destroy(cellDoor);
-                    Debug.Log("Button Pressed!!!");
-                    //GetComponent<Renderer>().material.color = Color.green;
-                }
-
-                if (hit.collider.CompareTag("ControlPanel"))
-                {
-                    Debug.Log("Button Pressed!!!");
                 }
 
             }
