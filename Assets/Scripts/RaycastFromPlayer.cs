@@ -153,6 +153,7 @@ public class RaycastFromPlayer : MonoBehaviour
                 {
                     Destroy(cellDoor);
                     Debug.Log("Button Pressed!!!");
+                    //GetComponent<Renderer>().material.color = Color.green;
                 }
 
                 if (hit.collider.CompareTag("ControlPanel"))
