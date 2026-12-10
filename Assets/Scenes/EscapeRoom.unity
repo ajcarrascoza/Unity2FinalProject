@@ -4166,7 +4166,7 @@ PrefabInstance:
       objectReference: {fileID: 305419379}
     - target: {fileID: 977984329935625993, guid: bf9167a03610bbf45868e49bb6f5e478, type: 3}
       propertyPath: m_VersionIndex
-      value: 2860
+      value: 2863
       objectReference: {fileID: 0}
     - target: {fileID: 2036436939922985738, guid: bf9167a03610bbf45868e49bb6f5e478, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -4230,7 +4230,7 @@ PrefabInstance:
       objectReference: {fileID: 1756765283}
     - target: {fileID: 5329838104035875483, guid: bf9167a03610bbf45868e49bb6f5e478, type: 3}
       propertyPath: m_VersionIndex
-      value: 1559
+      value: 1562
       objectReference: {fileID: 0}
     - target: {fileID: 6020921333964301815, guid: bf9167a03610bbf45868e49bb6f5e478, type: 3}
       propertyPath: m_Name
