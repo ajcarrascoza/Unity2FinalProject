@@ -19,6 +19,7 @@ public class RaycastFromPlayer : MonoBehaviour
     bool doorUnlocked = false;
     MeshRenderer hitObj;
     public GameObject messageBox;
+    public GameObject cell3;
 
     
     
@@ -121,6 +122,11 @@ public class RaycastFromPlayer : MonoBehaviour
                 {
                     leftDoor.SetTrigger("OpenDoor");
                     rightDoor.SetTrigger("OpenDoor");
+                }
+
+                if (hit.collider.CompareTag("Cell"))
+                {
+                    Destroy(cell3);
                 }
 
             }
