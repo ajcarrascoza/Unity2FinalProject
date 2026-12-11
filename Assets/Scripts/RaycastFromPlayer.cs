@@ -20,6 +20,8 @@ public class RaycastFromPlayer : MonoBehaviour
     MeshRenderer hitObj;
     public GameObject messageBox;
     public GameObject cell3;
+    public Animator leftSewerDoor;
+    public Animator rightSewerDoor;
 
     
     
@@ -129,6 +131,12 @@ public class RaycastFromPlayer : MonoBehaviour
                     Destroy(cell3);
                 }
 
+                if (hit.collider.CompareTag("Wheel"))
+                {
+                    leftSewerDoor.SetTrigger("OpenDoor");
+                    rightSewerDoor.SetTrigger("OpenDoor");
+                    Debug.Log("OpenDoor!!!");
+                }
             }
         }
     }

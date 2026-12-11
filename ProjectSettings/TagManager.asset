@@ -9,6 +9,8 @@ TagManager:
   - DoorButton
   - Cell
   - ControlPanel
+  - Enemy
+  - Wheel
   layers:
   - Default
   - TransparentFX
