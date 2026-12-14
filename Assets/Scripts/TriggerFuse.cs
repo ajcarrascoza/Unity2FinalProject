@@ -9,6 +9,7 @@ public class TriggerFuse : MonoBehaviour
     string objTag;
     public GameObject obj;
 
+
     private void OnTriggerStay(Collider other)
     {
 
@@ -23,15 +24,15 @@ public class TriggerFuse : MonoBehaviour
 
     }
 
-    private void OnTriggerExit(Collider other)
-    {
-        if (other.gameObject.name == objTag)
-        {
-            if (other.gameObject.name == "Fuse")
-            {
-                raycastScript.blueBox = false;
-            }
-        }
-    }
+    //private void OnTriggerExit(Collider other)
+    //{
+    //    if (other.gameObject.name == objTag)
+    //    {
+    //        if (other.gameObject.name == "Fuse")
+    //        {
+    //            raycastScript.blueBox = false;
+    //        }
+    //    }
+    //}
 }
 
