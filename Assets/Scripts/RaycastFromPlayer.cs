@@ -12,6 +12,7 @@ public class RaycastFromPlayer : MonoBehaviour
     public bool redBox = false;
     public bool blueBox = false;
     public bool yellowBox = false;
+    public bool noLock = false;
 
     public GameObject doorButton;
     public Animator leftDoor;
@@ -54,6 +55,12 @@ public class RaycastFromPlayer : MonoBehaviour
         {
             hitObj.materials[1].SetFloat("_Scale", 1.0f);
             hitObj = null;
+        }
+
+        if (noLock)
+        {
+            doorButton.GetComponent<Renderer>().material.color = Color.green;
+            doorUnlocked = true;
         }
 
         messageBox.SetActive(false);

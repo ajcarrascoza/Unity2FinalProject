@@ -8,7 +8,7 @@ using TMPro;
 public class PlayerHealth : MonoBehaviour
 {
     public Image healthBar;
-    public float playerHealth = 100;
+    public float playerHealth = 1;
     public float currentHealth;
     public TMP_Text Status;
     // Start is called before the first frame update
@@ -25,7 +25,7 @@ public class PlayerHealth : MonoBehaviour
         }
         if(currentHealth <= 0)
         {
-            Status.text = "You Died!";
+            Status.text = "You Got Captured!";
             StartCoroutine(Respawn());
             //Player Dead
         }
@@ -33,6 +33,6 @@ public class PlayerHealth : MonoBehaviour
     IEnumerator Respawn()
     {
         yield return new WaitForSeconds(2.5f);
-        SceneManager.LoadScene(1);
+        SceneManager.LoadScene(2);
     }
 }
