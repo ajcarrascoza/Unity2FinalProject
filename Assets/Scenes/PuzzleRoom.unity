@@ -7922,6 +7922,10 @@ PrefabInstance:
       propertyPath: cellDoor
       value: 
       objectReference: {fileID: 1637400865}
+    - target: {fileID: 1260938798518618253, guid: 075d05b131fba9140a252c2c711b02c1, type: 3}
+      propertyPath: raycastDistance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 1950899070257316648, guid: 075d05b131fba9140a252c2c711b02c1, type: 3}
       propertyPath: m_Name
       value: Player

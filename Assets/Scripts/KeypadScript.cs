@@ -16,6 +16,7 @@ public class KeypadScript : MonoBehaviour
     public Camera cutSceneCamera;
     public Camera playerCamera;
     public GameObject firstSelectedButton;
+    public Animator sewerGate;
 
     FPMovement movement;
     MouseLook[] lookScripts;
@@ -66,13 +67,15 @@ public class KeypadScript : MonoBehaviour
         {
             if (enteredpassword == password)
             {
+                Close();
                 completed = true;
                 keypadDisplay.text = "Correct Passcode";
-                playerCamera.enabled = false;
-                cutSceneCamera.enabled = true;
-                Destroy(escapePodStand);
-                escapePod.GetComponent<BoxCollider>().enabled = false;
-                Close();
+                //playerCamera.enabled = false;
+                //cutSceneCamera.enabled = true;
+                //Destroy(escapePodStand);
+                //escapePod.GetComponent<BoxCollider>().enabled = false;
+                sewerGate.SetTrigger("Move");
+                
             }
             else
             {

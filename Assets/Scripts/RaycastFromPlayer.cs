@@ -5,7 +5,7 @@ using UnityEngine.InputSystem;
 
 public class RaycastFromPlayer : MonoBehaviour
 {
-    public float raycastDistance = 5.0f;
+    public float raycastDistance = 10.0f;
     bool holdingItem = false;
     GameObject heldObj;
 
