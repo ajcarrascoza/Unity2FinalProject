@@ -7,7 +7,8 @@ public class TrophyTrigger : MonoBehaviour
     public RaycastFromPlayer raycastScript;
     [SerializeField]
     string objTag;
-    public Animator door;
+    public Animator trophyCase;
+    
 
     private void OnTriggerStay(Collider other)
     {
@@ -17,7 +18,8 @@ public class TrophyTrigger : MonoBehaviour
             if (other.gameObject.name == "Trophy")
             {
                 raycastScript.blueBox = true;
-                door.SetTrigger("OpenDoor");
+                trophyCase.SetTrigger("Move");
+                //Destroy(GetComponent<BoxCollider>());
             }
         }
 
