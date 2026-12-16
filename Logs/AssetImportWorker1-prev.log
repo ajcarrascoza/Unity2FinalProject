@@ -1,38 +1,49 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.4/respin/6000.4.12f1-6df48370b9ce' branch; Version is '6000.4.12f1 (3ca267ce8005) revision 3973735'; Using compiler version '194234433'; Build Type 'Release'
-OS: 'Windows 11  (10.0.26200) Enterprise' Language: 'en' Physical Memory: 32188 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-andyc" at "2026-12-16T16:57:23.2910508Z"
+OS: 'Windows 11  (10.0.26300) Core' Language: 'en' Physical Memory: 15652 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-16T16:37:35Z
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-008027372" at "2026-12-16T16:37:35.6316599Z"
+Date: 2026-12-16T16:57:23Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 8416, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              77c2fa5212284e71a2dbdc05b373b26f
+  Correlation Id:          a2a38f25696130a74ff2ed44c410592f
+  External correlation Id: 7358938315355269136
+  Machine Id:              3PEGU7Gar84QI+3pNqkN5Trf8/M=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-andyc" (connect: 0.00s, validation: 0.00s, handshake: 0.05s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-andyc-notifications" at "2026-12-16T16:57:23.3461232Z"
+[Licensing::Module] Licensing Background thread has ended after 0.06s
 
 COMMAND LINE ARGUMENTS:
-C:\Program Files\Unity 6000.4.12f1\Editor\Unity.exe
+C:\Program Files\Unity\Hub\Editor\6000.4.12f1\Editor\Unity.exe
 -adb2
 -batchMode
 -noUpm
 -name
 AssetImportWorker1
 -projectPath
-C:/Users/008027372/OneDrive - New England Institute of Technology/Desktop/myprojects/Unity2FinalProject
+C:/School/Term 5 (New)/Unity II/UnityIIFinalProject
 -logFile
 Logs/AssetImportWorker1.log
 -srvPort
-55863
+59960
 -licensingIpc
-LicenseClient-008027372
+LicenseClient-andyc
 -force-d3d12
 -job-worker-count
-9
+7
 -background-job-worker-count
 8
 -gc-helper-count
 1
 -name
 AssetImport
-Successfully changed project path to: C:/Users/008027372/OneDrive - New England Institute of Technology/Desktop/myprojects/Unity2FinalProject
-C:/Users/008027372/OneDrive - New England Institute of Technology/Desktop/myprojects/Unity2FinalProject
+Successfully changed project path to: C:/School/Term 5 (New)/Unity II/UnityIIFinalProject
+C:/School/Term 5 (New)/Unity II/UnityIIFinalProject
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
@@ -68,17 +79,13 @@ C:/Users/008027372/OneDrive - New England Institute of Technology/Desktop/myproj
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [14016]  Target information:
+Player connection [38628]  Target information:
 
-Player connection [14016]  * "[IP] 10.72.46.40 [Port] 0 [Flags] 2 [Guid] 2157873959 [EditorId] 2157873959 [Version] 1048832 [Id] WindowsEditor(7,N209B3) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [38628]  * "[IP] 10.82.1.201 [Port] 0 [Flags] 2 [Guid] 7755568 [EditorId] 7755568 [Version] 1048832 [Id] WindowsEditor(7,AndyLaptop) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [14016]  * "[IP] 192.168.132.1 [Port] 0 [Flags] 2 [Guid] 2157873959 [EditorId] 2157873959 [Version] 1048832 [Id] WindowsEditor(7,N209B3) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
-
-Player connection [14016]  * "[IP] 192.168.61.1 [Port] 0 [Flags] 2 [Guid] 2157873959 [EditorId] 2157873959 [Version] 1048832 [Id] WindowsEditor(7,N209B3) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
-
-Player connection [14016] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [14016] Host joined alternative multi-casting on [225.0.0.222:34997]...
-JobSystem: Creating JobQueue using job-worker-count value 9
+Player connection [38628] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [38628] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
@@ -89,57 +96,30 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 10.03 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 3.71 ms, found 4 plugins.
 Initialize engine version: 6000.4.12f1 (3ca267ce8005)
-[Subsystems] Discovering subsystems at path C:/Program Files/Unity 6000.4.12f1/Editor/Data/Resources/UnitySubsystems
-[Subsystems] Discovering subsystems at path C:/Users/008027372/OneDrive - New England Institute of Technology/Desktop/myprojects/Unity2FinalProject/Assets
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.4.12f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/School/Term 5 (New)/Unity II/UnityIIFinalProject/Assets
 Forcing GfxDevice: Direct3D 12
 GfxDevice: creating device client; kGfxThreadingModeNonThreaded
 d3d12: failed to query info queue interface (0x80004002).
 Direct3D:
     Version:         Direct3D 12 [level 12.2]
-    Renderer:        NVIDIA GeForce RTX 5070 (ID=0x2f04)
+    Renderer:        NVIDIA GeForce RTX 4060 Laptop GPU (ID=0x28e0)
     Vendor:          NVIDIA
-    VRAM:            11944 MB
-    App VRAM Budget: 11176 MB
-    Driver:          32.0.16.1088
+    VRAM:            7956 MB
+    App VRAM Budget: 7188 MB
+    Driver:          32.0.15.9159
 Initialize mono
-Mono path[0] = 'C:/Program Files/Unity 6000.4.12f1/Editor/Data/Managed'
-Mono path[1] = 'C:/Program Files/Unity 6000.4.12f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
-Mono config path = 'C:/Program Files/Unity 6000.4.12f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56696
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.4.12f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.4.12f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.4.12f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56348
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
-Register platform support module: C:/Program Files/Unity 6000.4.12f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-[Licensing::Module] Licensing is not yet initialized.
-[Licensing::Client] Error: HandshakeResponse reported an error:
-	ResponseCode: 505
-	ResponseStatus: Unsupported protocol version '1.18.1'.
-[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-008027372"
-[Licensing::IpcConnector] LicenseClient-008027372 channel disconnected successfully.
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-008027372-6000.4.12" at "2026-12-16T16:37:38.7044123Z"
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 30156, path: "C:/Program Files/Unity 6000.4.12f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
-[Licensing::Module] LicensingClient has failed validation; ignoring
-[Licensing::Client] Handshaking with LicensingClient:
-  Version:                 1.18.1+9fbee8e
-  Session Id:              c4663695ce4d42c482a40d64a7cd4f81
-  Correlation Id:          98309ff300da1a1d260afb2bc46c3d96
-  External correlation Id: 3800051406950448253
-  Machine Id:              M6vy6zIHImjC/M1FTFAR8fGj3dY=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-008027372-6000.4.12" (connect: 0.00s, validation: 0.00s, handshake: 0.02s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-008027372-6000.4.12-notifications" at "2026-12-16T16:37:38.7238519Z"
-[Licensing::Module] Licensing Background thread has ended after 3.09s
-[Licensing::Module] Licensing is initialized (took 1.11s).
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] License group:
-  Id: 2475991243353-UnityPersXXXX
-  Product: Unity Personal
-  Type: Assigned
-  Expiration: Unlimited
-Register platform support module: C:/Program Files/Unity 6000.4.12f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
-Registered in 1.119078 seconds.
-Native extension for Android target not found
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.12f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.004162 seconds.
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
@@ -147,28 +127,33 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.304 seconds
-Domain Reload Profiling: 1943ms
-	BeginReloadAssembly (238ms)
-	RebuildCommonClasses (32ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (1199ms)
-	LoadAllAssembliesAndSetupDomain (160ms)
-		LoadAssemblies (229ms)
-		AnalyzeDomain (150ms)
-			TypeCache.Refresh (150ms)
-				TypeCache.ScanAssembly (136ms)
-	FinalizeReload (305ms)
+- Finished resetting the current domain, in  0.466 seconds
+Domain Reload Profiling: 911ms
+	BeginReloadAssembly (115ms)
+	RebuildCommonClasses (39ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (74ms)
+	LoadAllAssembliesAndSetupDomain (204ms)
+		LoadAssemblies (111ms)
+		AnalyzeDomain (194ms)
+			TypeCache.Refresh (192ms)
+				TypeCache.ScanAssembly (176ms)
+	FinalizeReload (468ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (42ms)
-			BeforeProcessingInitializeOnLoad (61ms)
-			ProcessInitializeOnLoadAttributes (79ms)
-			ProcessInitializeOnLoadMethodAttributes (69ms)
+			InitializePlatformSupportModulesInManaged (55ms)
+			BeforeProcessingInitializeOnLoad (115ms)
+			ProcessInitializeOnLoadAttributes (127ms)
+			ProcessInitializeOnLoadMethodAttributes (91ms)
 ========================================================================
 Worker process is ready to serve import requests
 Import Worker Mode flag is 0x00
 Begin MonoManager ReloadAssembly
 [Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 2475843727817-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
 Assembly Assembly-CSharp-Editor-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor-firstpass.dll not valid. Loading of assembly skipped.
 Assembly Assembly-CSharp-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-firstpass.dll not valid. Loading of assembly skipped.
 Assembly DocCodeExamples.dll at Library/ScriptAssemblies/DocCodeExamples.dll not valid. Loading of assembly skipped.
@@ -199,23 +184,12 @@ Assembly Unity.UnifiedRayTracing.Editor.Tests.dll at Library/ScriptAssemblies/Un
 Assembly UnityEditor.UI.Common.Tests.dll at Library/ScriptAssemblies/UnityEditor.UI.Common.Tests.dll not valid. Loading of assembly skipped.
 Assembly UnityEditor.UI.EditorTests.dll at Library/ScriptAssemblies/UnityEditor.UI.EditorTests.dll not valid. Loading of assembly skipped.
 Assembly UnityEngine.UI.Tests.dll at Library/ScriptAssemblies/UnityEngine.UI.Tests.dll not valid. Loading of assembly skipped.
-DirectoryNotFoundException: Could not find a part of the path "C:\Users\008027372\OneDrive - New England Institute of Technology\Desktop\myprojects\Unity2FinalProject\Library\PackageCache\com.unity.collections@5b6ebd78ccc0\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll"
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <f713e1c3c5f545ce9b1df47230f4f853>:0 
-  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <f713e1c3c5f545ce9b1df47230f4f853>:0 
-  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
-  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
-  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00043] in <b2eb3a993ec44b92abc19c05010e7fa0>:0 
-  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00006] in <b2eb3a993ec44b92abc19c05010e7fa0>:0 
-
-Refreshing native plugins compatible for Editor in 3.58 ms, found 4 plugins.
-Native extension for Android target not found
+Refreshing native plugins compatible for Editor in 4.05 ms, found 4 plugins.
 Native extension for WindowsStandalone target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
-Refreshing native plugins compatible for Editor in 4.45 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 2.57 ms, found 4 plugins.
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
@@ -224,1061 +198,81 @@ Refreshing native plugins compatible for Editor in 4.45 ms, found 4 plugins.
 [MODES] Loading mode Default (0) for mode-current-id-UnityIIFinalProject
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.693 seconds
-Domain Reload Profiling: 1441ms
-	BeginReloadAssembly (169ms)
-		DisableScriptedObjects (4ms)
-		CreateAndSetChildDomain (29ms)
-	RebuildCommonClasses (29ms)
-	RebuildNativeTypeToScriptingClass (9ms)
-	initialDomainReloadingComplete (101ms)
-	LoadAllAssembliesAndSetupDomain (440ms)
-		LoadAssemblies (306ms)
-		AnalyzeDomain (231ms)
-			TypeCache.Refresh (164ms)
-				TypeCache.ScanAssembly (143ms)
-			BuildScriptInfoCaches (59ms)
-			ResolveRequiredComponents (7ms)
-	FinalizeReload (693ms)
+- Finished resetting the current domain, in  1.078 seconds
+Domain Reload Profiling: 2293ms
+	BeginReloadAssembly (234ms)
+		DisableScriptedObjects (8ms)
+		CreateAndSetChildDomain (45ms)
+	RebuildCommonClasses (32ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (107ms)
+	LoadAllAssembliesAndSetupDomain (830ms)
+		LoadAssemblies (629ms)
+		AnalyzeDomain (319ms)
+			TypeCache.Refresh (224ms)
+				TypeCache.ScanAssembly (210ms)
+			BuildScriptInfoCaches (80ms)
+			ResolveRequiredComponents (11ms)
+	FinalizeReload (1078ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (8ms)
-			BeforeProcessingInitializeOnLoad (136ms)
-			ProcessInitializeOnLoadAttributes (258ms)
-			ProcessInitializeOnLoadMethodAttributes (86ms)
-			AfterProcessingInitializeOnLoad (7ms)
-		AwakeInstancesAfterBackupRestoration (9ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
-Refreshing native plugins compatible for Editor in 5.40 ms, found 4 plugins.
+			BeforeProcessingInitializeOnLoad (200ms)
+			ProcessInitializeOnLoadAttributes (415ms)
+			ProcessInitializeOnLoadMethodAttributes (146ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 2.18 ms, found 4 plugins.
 Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6946 unused Assets / (5.1 MB). Loaded Objects now: 7788.
-Memory consumption went from 169.1 MB to 164.1 MB.
-Total: 12.326100 ms (FindLiveObjects: 1.525000 ms CreateObjectMapping: 2.366300 ms MarkObjects: 5.756100 ms  DeleteObjects: 2.675700 ms)
+Unloading 6946 unused Assets / (6.3 MB). Loaded Objects now: 7805.
+Memory consumption went from 187.0 MB to 180.7 MB.
+Total: 13.805300 ms (FindLiveObjects: 1.078300 ms CreateObjectMapping: 1.159200 ms MarkObjects: 7.738700 ms  DeleteObjects: 3.825800 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 181389.728181 seconds.
-  path: Assets/Sewer/obj/wall_station_doorway.obj
-  importAddress: Guid(d35806e451cb95243887db52c247e2e5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/obj/wall_station_doorway.obj using Guid(d35806e451cb95243887db52c247e2e5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f0252d8ff66aaa3cde24e4e2f6941eee') in 0.1034782 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1f37c02d3da1a92e0f8321e7a2abf7a9 DependenciesID=1240c759ef31ec30341c6990dd7fa31c StaticDependenciesID=a654efb55c61e51a445385dd53d65a21 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+  Time since last request: 370698.651129 seconds.
+  path: Assets/Scenes/AdversaryRoom/NavMesh-Maze.asset
+  importAddress: Guid(a4364e35ac2e32d4894b83b5351e86aa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/AdversaryRoom/NavMesh-Maze.asset using Guid(a4364e35ac2e32d4894b83b5351e86aa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter)Invalid serialized file header. File: "Assets/Scenes/AdversaryRoom/NavMesh-Maze.asset".
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:LoadMainAssetAtPath (string)
+UnityEditor.Search.AssetIndexer:IndexProperties (int&,string&,bool&)
+UnityEditor.Search.AssetIndexer:IndexDocument (string,bool)
+UnityEditor.Search.SearchIndexArtifactImporter:OnImportAsset (UnityEditor.AssetImporters.AssetImportContext)
+UnityEditor.AssetImporters.ScriptedImporter:GenerateAssetData (UnityEditor.AssetImporters.AssetImportContext)
 
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Sewer/obj/door_sewer.obj
-  importAddress: Guid(88ed724b7874b184c822f233bbc91c4d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/obj/door_sewer.obj using Guid(88ed724b7874b184c822f233bbc91c4d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b082887b3ce0c3a7efbc5ab14152989b') in 0.0097558 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=44cf0a200ada1e913519759f9193a188 DependenciesID=7883bef181c6472344d668685841c1e6 StaticDependenciesID=6e7e8692492662d9e230f29c845f2c21 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+[C:\build\output\unity\unity\Runtime\Serialize\SerializedFile.cpp line 872]
 
-========================================================================
-Received Import Request.
-  Time since last request: 0.000024 seconds.
-  path: Assets/Prison/fbx/chapel_lectern.fbx
-  importAddress: Guid(01ea76dc9e2f90c459bc6354782d7475) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/chapel_lectern.fbx using Guid(01ea76dc9e2f90c459bc6354782d7475) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '58abfc2f57e1e8f43effb65087367a6a') in 0.0270622 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9e9f81073894fbee26b12b0c855b6e6e DependenciesID=4a28c812ef77baff119b8932ef9b36f7 StaticDependenciesID=aa2f865830faf779a623cfcd9dceffbd 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+Unknown error occurred while loading 'Assets/Scenes/AdversaryRoom/NavMesh-Maze.asset'.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:LoadMainAssetAtPath (string)
+UnityEditor.Search.AssetIndexer:IndexProperties (int&,string&,bool&)
+UnityEditor.Search.AssetIndexer:IndexDocument (string,bool)
+UnityEditor.Search.SearchIndexArtifactImporter:OnImportAsset (UnityEditor.AssetImporters.AssetImportContext)
+UnityEditor.AssetImporters.ScriptedImporter:GenerateAssetData (UnityEditor.AssetImporters.AssetImportContext)
 
-========================================================================
-Received Import Request.
-  Time since last request: 0.000032 seconds.
-  path: Assets/Sewer/obj/bridge_planks.obj
-  importAddress: Guid(53da56ee8b0f0e64ea6bcb2040915463) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/obj/bridge_planks.obj using Guid(53da56ee8b0f0e64ea6bcb2040915463) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3071ab9e428ca2c07820da93b84b0ba8') in 0.0091052 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=57e0525ff8b0be512822f4e1c4912170 DependenciesID=77d2ce3b8ac85f326b9871e8ab89fa0f StaticDependenciesID=350b8b9090788e01d90798e3abfc823c 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+[ line 0]
 
-========================================================================
-Received Import Request.
-  Time since last request: 0.000022 seconds.
-  path: Assets/Sewer/fbx/wall_sewer_plain.fbx
-  importAddress: Guid(d4ba4cd208289bf45b8bf2d756a03bd3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/wall_sewer_plain.fbx using Guid(d4ba4cd208289bf45b8bf2d756a03bd3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a5af8f7e07d61dc258819e07f88d6a46') in 0.0215277 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=73c9e7e7e6e797cf91de74067527cabc DependenciesID=a588e2b899f50c91619c3d456e8ad6ff StaticDependenciesID=765ee33fb7560374346f84904f8bbd5e 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+Invalid serialized file header. File: "Assets/Scenes/AdversaryRoom/NavMesh-Maze.asset".
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:GetDependencies (string,bool)
+UnityEditor.Search.AssetIndexer:IndexDependencies (int&,string&)
+UnityEditor.Search.AssetIndexer:IndexDocument (string,bool)
+UnityEditor.Search.SearchIndexArtifactImporter:OnImportAsset (UnityEditor.AssetImporters.AssetImportContext)
+UnityEditor.AssetImporters.ScriptedImporter:GenerateAssetData (UnityEditor.AssetImporters.AssetImportContext)
 
-========================================================================
-Received Import Request.
-  Time since last request: 0.000022 seconds.
-  path: Assets/Sewer/obj/water_trickle.obj
-  importAddress: Guid(2215279659feb95428188ef1182f66c5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/obj/water_trickle.obj using Guid(2215279659feb95428188ef1182f66c5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'fe8eaabde4911fa714810f1162e2e402') in 0.0088558 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d763ff9f0c4e5d5a9da96b3101d54f91 DependenciesID=5fef51e4eded586c382173c66b6ff244 StaticDependenciesID=0512373824f380a9c8b7274111db1dc1 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+[C:\build\output\unity\unity\Runtime\Serialize\SerializedFile.cpp line 872]
 
-========================================================================
-Received Import Request.
-  Time since last request: 0.000024 seconds.
-  path: Assets/Sewer/obj/wall_sewer_wide.obj
-  importAddress: Guid(9dc78dc509a1ba349801b92f50c0e9d3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/obj/wall_sewer_wide.obj using Guid(9dc78dc509a1ba349801b92f50c0e9d3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a3b24bbfd55fd7a45578bdc909d5ae1a') in 0.0101527 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6fff045ac9dad8a4792147d8a4101df6 DependenciesID=cc7fd4664ec9855b4a7c3ffac09ca005 StaticDependenciesID=4f17f0a7d2104455703339e9d3dd25b3 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000029 seconds.
-  path: Assets/Scenes/PlatformingRoom/Lightmap-1_comp_light.exr
-  importAddress: Guid(b23617ca2575687449db50bf3fadba8a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scenes/PlatformingRoom/Lightmap-1_comp_light.exr using Guid(b23617ca2575687449db50bf3fadba8a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'bdf676092dcce3b7b30a629baee64d52') in 0.0340052 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a5d1d9d493598f0973700aed2c7fb5ed DependenciesID=aed91bce7a09b2445238e432d18d1388 StaticDependenciesID=0cfff17d5a420268a2bc7bbfa1db0094 
+ -> (Import Result ID: 'c4934b500b7abadc58df708ea41ee3aa') in 0.066049 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5f403f69d94fe2805ff6a453477db6c8 DependenciesID=9701d123256a083186ed6cda1ca791a2 StaticDependenciesID=74c421e09cd5333ae9109554d076e526 
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Scenes/EscapeRoom.unity
-  importAddress: Guid(acdf1151fde07f048a0fef5bcc25f31a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scenes/EscapeRoom.unity using Guid(acdf1151fde07f048a0fef5bcc25f31a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a919c36ed0cf92451b1900df26dbdcf9') in 0.0174235 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=87559be7d979335e95b3188dd00d91e2 DependenciesID=a64d7b26817560ed2688bf2e1157ebd8 StaticDependenciesID=5424a9ea3f185835b280234fff350618 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000026 seconds.
-  path: Assets/Sewer/fbx/wall_sewer_overflow.fbx
-  importAddress: Guid(39cae4981bc0fa4469928202db66a7ef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/wall_sewer_overflow.fbx using Guid(39cae4981bc0fa4469928202db66a7ef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0a463624b551b1d41aedb1b4551acc29') in 0.0169238 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=256d8561b51d13857cd5c45f7e738c08 DependenciesID=47b342aafdc06b30f1248fa18acd7b41 StaticDependenciesID=50eb67ad022b3c6258b2ae6e247c8b66 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000041 seconds.
-  path: Assets/Sewer/fbx/tyre_sewer.fbx
-  importAddress: Guid(9782d5d601bd49d4d85c8851a1ce49c2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/tyre_sewer.fbx using Guid(9782d5d601bd49d4d85c8851a1ce49c2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7fc49876193bcf0c50e96486fb5c4ee5') in 0.0199348 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2b6d6475a9548302c7b9ccbe5fa8ab70 DependenciesID=1b8968abab7f31ef703ba4c6e05ccecf StaticDependenciesID=fae042c0118ee3c8252272db4a6d4bd1 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/Sewer/Textures/water_sewer_foul.png
-  importAddress: Guid(940a157bce2be344aa9f8bc3aa5bc585) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/Textures/water_sewer_foul.png using Guid(940a157bce2be344aa9f8bc3aa5bc585) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '141748e3929a70ad26b8235298ff2a11') in 0.0092363 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7d2eba24e2e51d3a72e7f35509d0357f DependenciesID=6f56c75d84fa07141d892896aeb4719a StaticDependenciesID=846c49ef3340cbaa5b5c7b610b41418c 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Sewer/fbx/channel_cross.fbx
-  importAddress: Guid(376ddc4131719d944a2c7e2229feba65) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/channel_cross.fbx using Guid(376ddc4131719d944a2c7e2229feba65) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '869fea18fd65143a9bce0c4eead1330d') in 0.0191682 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=edd3713621806b8d3d029461d6348fea DependenciesID=5342b6df1d98cf4523d203103b1dd02c StaticDependenciesID=214fbc79cc419ca8c071c3e2d195591c 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 30
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000023 seconds.
-  path: Assets/Sewer/fbx/wall_sewer_stained.fbx
-  importAddress: Guid(f57dceebdd8c6b945ba5f1f754ee1d96) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/wall_sewer_stained.fbx using Guid(f57dceebdd8c6b945ba5f1f754ee1d96) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ad906e11859c06dd45ee1d21e03a3606') in 0.0166185 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b1eb5145251b34d8aca548e45053fae0 DependenciesID=22e735885e7f09100a76beb29a795d34 StaticDependenciesID=5beacff1fc4327bb798513515c77ab9e 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000034 seconds.
-  path: Assets/Sewer/fbx/tunnel_sewer_end.fbx
-  importAddress: Guid(4d169a0365e164940a9c36d901ad8995) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/tunnel_sewer_end.fbx using Guid(4d169a0365e164940a9c36d901ad8995) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'bbd1bfade06a1618e526b326ece4039e') in 0.0202874 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=866a70ab2d0199c27246b14fba2d8b75 DependenciesID=59bf7535c4a1e5bd5d52fe4e28519b37 StaticDependenciesID=b1b05d9e00637bdeb530e05663151a98 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 55
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000026 seconds.
-  path: Assets/Keypad/Textures/Panel_emissive2.png
-  importAddress: Guid(529019314d221b84ebfb2f540c9fc676) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Keypad/Textures/Panel_emissive2.png using Guid(529019314d221b84ebfb2f540c9fc676) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '99bde3b15373b906eecc12fc3707a5a1') in 0.0099521 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3d54022c281c9dea3bfe577c865ddf0c DependenciesID=3a3946ac17294e2d1333284ee358bdca StaticDependenciesID=2a132573db2a96507b1717a7dcb83c38 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000022 seconds.
-  path: Assets/Keypad/Sounds/sfx_keypadClick.wav
-  importAddress: Guid(89d62380470be9e47ba7cf3f97105142) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Keypad/Sounds/sfx_keypadClick.wav using Guid(89d62380470be9e47ba7cf3f97105142) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '04a111be32fcabec4631127ed527639c') in 0.0106082 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a2ac7f0bbf2dced242487c65a77222ff DependenciesID=e453e40dba28933be7b238323772533b StaticDependenciesID=50462eaf0ac3e4c9bb103da0f2da96db 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000022 seconds.
-  path: Assets/Prefabs/lamp_well_sewer.prefab
-  importAddress: Guid(2d6bfbf671046e4478b9d4c117f8337c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prefabs/lamp_well_sewer.prefab using Guid(2d6bfbf671046e4478b9d4c117f8337c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'bd2529c8734f891af0b16ae18f9a7ee2') in 0.0148753 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=624ebfd9a15704a7c8b0a288c6b348f7 DependenciesID=4c2984fffa7e2e8204266833a18ebcaa StaticDependenciesID=494854b97b7ae28c057e7e1a05f3f846 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 27
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/Prison/fbx/floor_painted_lines_4x4.fbx
-  importAddress: Guid(4825e52d723811a43a37d499ac1a05e0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/floor_painted_lines_4x4.fbx using Guid(4825e52d723811a43a37d499ac1a05e0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0eb3c9dee132fe6530d28f414bac8b59') in 0.0110796 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5709740e508697612a909216aa95cd22 DependenciesID=d9c476718a354029fa662aa46028e5cd StaticDependenciesID=7d2c4ad3c115bcea3d3914db5d053e26 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000023 seconds.
-  path: Assets/Sewer/fbx/drum_sewer.fbx
-  importAddress: Guid(fb3d7b2fc4d772e4b87c0a5fd54fa98c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/drum_sewer.fbx using Guid(fb3d7b2fc4d772e4b87c0a5fd54fa98c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6a82b8b22ff76f3a58efacd25c0c78a7') in 0.0157112 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=82de19e8a51623ae1e79297c17941018 DependenciesID=60262eb6aef07212a28eae68152ed836 StaticDependenciesID=ae0b60431553d1d01c04c0734d8b44bc 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000026 seconds.
-  path: Assets/Prison/fbx/security_gate_turnstile.fbx
-  importAddress: Guid(5d765c1bdbb1c4248aeefe86de035f83) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/security_gate_turnstile.fbx using Guid(5d765c1bdbb1c4248aeefe86de035f83) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1af8ca54dbe298360f655f87ef7f7d63') in 0.0132308 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=57016897c061fa12d6bb569d6f1a6593 DependenciesID=7b920489c27e22a882bb0ea17912c0cb StaticDependenciesID=a166e470b4b4b162f548a33295ec0359 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000039 seconds.
-  path: Assets/Fillefranz/Tools/Tools/DataTypes.cs
-  importAddress: Guid(bffcc2488fe5d97479efb17b931267b4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Fillefranz/Tools/Tools/DataTypes.cs using Guid(bffcc2488fe5d97479efb17b931267b4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0b1aba8a77dd020bc5a8602b14dedf52') in 0.0050388 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=aa5db763c8083fc2be8ecc231ca898c5 DependenciesID=672963c01d5d113f0ce19648f51adeb9 StaticDependenciesID=8740b7a4ef980cf80de88567a2fbd460 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/Keypad/Materials/Urp
-  importAddress: Guid(1010d00caf76cee448ac7d2cd3f67aba) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Keypad/Materials/Urp using Guid(1010d00caf76cee448ac7d2cd3f67aba) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5c20407c20675be810787e7a44322ed2') in 0.0067648 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8baad1988abd8544b2f6196d7dda73d5 DependenciesID=c57d20f100a654e01dcb999f555dd5b0 StaticDependenciesID=50aede9fcb3492b34b5d6d03dda7ab49 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000023 seconds.
-  path: Assets/Sewer/fbx/channel_corner.fbx
-  importAddress: Guid(25d2bf3c43049094986ad8a7a21b0146) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/channel_corner.fbx using Guid(25d2bf3c43049094986ad8a7a21b0146) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c63caf4346125f68115e0e22414dc1fd') in 0.0204041 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d1016c506e7f5d050cfa40ab416ffa92 DependenciesID=331f88417957182f42ed1aaf090d3b62 StaticDependenciesID=785256b035bcba207aa4619ac74011af 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 40
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000023 seconds.
-  path: Assets/Sewer/fbx/floor_station.fbx
-  importAddress: Guid(9f3c11e94cb957d4cbccdf49e572a768) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/floor_station.fbx using Guid(9f3c11e94cb957d4cbccdf49e572a768) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '659adf7a72961a9c6cc007b9be002de1') in 0.0145987 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=53fee4e8bf143b7d6dedd0e0a7dc2aff DependenciesID=b56de103d34b58891b38c27a9b3f3ee0 StaticDependenciesID=79ee6a22c0c16fea47bf8d968b64b13e 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000029 seconds.
-  path: Assets/Sewer/obj/wall_sewer_deep_water.obj
-  importAddress: Guid(b16a44b395c94b04fbbd9b59346c7e3f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/obj/wall_sewer_deep_water.obj using Guid(b16a44b395c94b04fbbd9b59346c7e3f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '66665736d9fe54946670d4fc32e0c21b') in 0.0082991 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9f616a7d42ef3d0f5a9d18829edcfc6d DependenciesID=5ab68aaff1679a1bcbf051e690454d74 StaticDependenciesID=65672e565638faa46d1333369ec39dc6 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000032 seconds.
-  path: Assets/Fillefranz/Tools
-  importAddress: Guid(8da8ed9aaa5b61e43ac736f1b4c61ff7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Fillefranz/Tools using Guid(8da8ed9aaa5b61e43ac736f1b4c61ff7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a4fa9f359a3ee27d011325a1a7f1d200') in 0.0048713 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=de48992b2e1d71bdeced622f0777e5ce DependenciesID=3f2698ffba3b968d218a4a4c98f4dcb3 StaticDependenciesID=b9230a4452d57fa83b8bf55b3923b7bc 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Sewer/obj/shaft_manhole.obj
-  importAddress: Guid(b1860ff032d3c0247aa96f28a4297a47) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/obj/shaft_manhole.obj using Guid(b1860ff032d3c0247aa96f28a4297a47) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e9140510ed4e4d0de329b6b35170a8d8') in 0.0102373 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0c0af0a887c5bc9a03c13a4ff9dd0f2c DependenciesID=f6b1e1e3457333b5474af108f57deb57 StaticDependenciesID=62ad31815225120a074e757f40635c80 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Sewer/obj/lamp_station.obj
-  importAddress: Guid(15a1434b1a0efc44e94c5d34a483c414) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/obj/lamp_station.obj using Guid(15a1434b1a0efc44e94c5d34a483c414) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8da6aebcd6d9c0b060dddf53285f2a40') in 0.0104961 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a8bc2d51a183768a9d120d9faef85826 DependenciesID=3b802ae11251fbbf142937eeb97c3afc StaticDependenciesID=5e499f63eb16ca06f351b18d32abaf40 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Sewer/fbx/wall_station_plain.fbx
-  importAddress: Guid(b6c51c73966997d4a8cceb118ca6d1d1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/wall_station_plain.fbx using Guid(b6c51c73966997d4a8cceb118ca6d1d1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4e1cad178a253065e76a81fa272c57c1') in 0.0142067 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=db16ba29e24ab17f1ec33de78d479052 DependenciesID=797a017b76522a4c0cce8b2b0dc78735 StaticDependenciesID=9f71715317e27aec2ed8004a6b8509a1 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/Prison/fbx/tier_walkway_4m.fbx
-  importAddress: Guid(43dfed2244ce8734881010547a6f087c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/tier_walkway_4m.fbx using Guid(43dfed2244ce8734881010547a6f087c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'dce45009d523a829646ab27a78c838e0') in 0.0120541 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ed5ca944aea163d886ea7e0043e50bd4 DependenciesID=a675b922b76c1ae8a4384b0aa56e2a2c StaticDependenciesID=241076f905e84bb29ff724a632015b19 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Sewer/Textures/floor_sewer_wet.png
-  importAddress: Guid(8c4418390af78f14699bcf94547f5987) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/Textures/floor_sewer_wet.png using Guid(8c4418390af78f14699bcf94547f5987) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '195519ff634021165afabc976ce2cbe2') in 0.0073452 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=770eac3a65a882bcb4d982fb0b22c0e0 DependenciesID=a5a5265631155302431a74e032ce969c StaticDependenciesID=ef8be8c7f09ea49e64b7c2b4d49a6988 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Prison/fbx/shelving_unit_2m.fbx
-  importAddress: Guid(488d44903426d484387d21626e8efed1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/shelving_unit_2m.fbx using Guid(488d44903426d484387d21626e8efed1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6f0e3e7124716682ac08c498d4ebe122') in 0.0118587 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f457fd3146097b99b6d49b0e230f19a8 DependenciesID=6db6a68a3c90f8f8b6b1d78681c22c0c StaticDependenciesID=a2ce7b10ec98d489d08b388f87693317 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Prison/fbx/mess_table_round_1m.fbx
-  importAddress: Guid(a0b3de125c7007349837ac2cbe500a7c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/mess_table_round_1m.fbx using Guid(a0b3de125c7007349837ac2cbe500a7c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '29fede3b94acb42003c166ad081e238d') in 0.0111982 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d63857b346b24f77d31bd1efa0da6d0f DependenciesID=8077fdd18c42ae24ca770c418f9e3df3 StaticDependenciesID=120c4033673fdbc2249b31342ffd4c96 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000029 seconds.
-  path: Assets/Sewer/obj/wall_sewer_broken.obj
-  importAddress: Guid(7142fc100fcb71d42ae1869f1dd44d21) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/obj/wall_sewer_broken.obj using Guid(7142fc100fcb71d42ae1869f1dd44d21) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5ff699b9c5a932f3aa9b75b3c81a5139') in 0.0093765 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ed0515107d499cafb98ee36dfd07aa82 DependenciesID=079d83ff7eadb504e8235bd5c4332b10 StaticDependenciesID=4b29044008ca976892b56cb76cc7374d 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Fillefranz/PropMaker/Example Art/Height Maps
-  importAddress: Guid(7019940fdd5986b46a2d8bbd684b714b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Fillefranz/PropMaker/Example Art/Height Maps using Guid(7019940fdd5986b46a2d8bbd684b714b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2dfb0a8d6f00087cc34c61e26005a268') in 0.0047732 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fe9e71e655e569db24229c193e77ac3f DependenciesID=588a1acc81bb1d8d17fb05edf6abed35 StaticDependenciesID=8fad334cc506cd2f3709fa570e1faff5 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Prefabs/Ladder.prefab
-  importAddress: Guid(171163c4d3d47f94d968d553818d4e96) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prefabs/Ladder.prefab using Guid(171163c4d3d47f94d968d553818d4e96) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '478aacc4b5ee1544afeaa5319bf0cf23') in 0.0124902 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f7fce8f17ee88b0dc47cbae74c31ac6b DependenciesID=299c31a92c89c2277ae94a90e250b2be StaticDependenciesID=26a56f06ccbc83d6acff597220511200 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 13
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000023 seconds.
-  path: Assets/Prison/fbx/alarm_light.fbx
-  importAddress: Guid(e19a824f5bf5f9e4eb04c6cf069397e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/alarm_light.fbx using Guid(e19a824f5bf5f9e4eb04c6cf069397e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7c1f48b6adf4b5bda007290177531310') in 0.0133809 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9c1009eb626371c0272a219b78aaee41 DependenciesID=7913a306aebbf8dcb7b31eaaf5e33746 StaticDependenciesID=956d00c39f5f703355f901d0ba4a7034 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000030 seconds.
-  path: Assets/Scenes/EscapeRoom/Lightmap-1_comp_light.exr
-  importAddress: Guid(b53143eb745b59247ac481113ece385e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scenes/EscapeRoom/Lightmap-1_comp_light.exr using Guid(b53143eb745b59247ac481113ece385e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'dc19ce395ce466e443822a526b4617d7') in 0.0103774 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a0c0824e4106f1e3152bbb6c8044e676 DependenciesID=1a6ae1084ae6e01d028c01ddec25dca1 StaticDependenciesID=9dfb49a594ceceff72e92eda548dea16 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Prison/fbx/barrel_drum_steel.fbx
-  importAddress: Guid(36388ffb457b98e438a29d8f420e8bc1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/barrel_drum_steel.fbx using Guid(36388ffb457b98e438a29d8f420e8bc1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8bf42bb164913934072a549737ed92c3') in 0.0118469 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ae082834bbe77b3bc0e8c66180890919 DependenciesID=428fe3d36aa6d195acea4c344e7882d1 StaticDependenciesID=60a0534639cea2b3648643326814ea51 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Prison/fbx/guard_desk_2m.fbx
-  importAddress: Guid(a1d672f8adecdc84388eccad84f64f5d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/guard_desk_2m.fbx using Guid(a1d672f8adecdc84388eccad84f64f5d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '24e358d82164a301d764b4c3db305d18') in 0.0111378 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=64a7acee6dc3c62fa02a46574f969fb8 DependenciesID=f9a7a9d29f583dcef0ccc0936c4bb08d StaticDependenciesID=6c727fa76e2aea809282e39ee8fed6ac 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/Prison/fbx/locker_visitor_bank.fbx
-  importAddress: Guid(9ca18f7edc03bf44fad6e3922094bf3a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/locker_visitor_bank.fbx using Guid(9ca18f7edc03bf44fad6e3922094bf3a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4a1d1808cc430f3c156eb9bdbf24e2b4') in 0.0123417 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=81609f484b15b98cb37e7850586a521d DependenciesID=91b6720bfdc9722e1520fee98ae2bbef StaticDependenciesID=e9d394ea80caaa8f4d06ab23cfeabfd8 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000032 seconds.
-  path: Assets/Prison/fbx/single_bed.fbx
-  importAddress: Guid(f66993dc749d56c418d8a9aed57c2b96) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/single_bed.fbx using Guid(f66993dc749d56c418d8a9aed57c2b96) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '83e834ef652d273a218743956d1bfd38') in 0.0111291 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3777f14dcb86b725573578a4ce92efdb DependenciesID=7bdbbcb0143bb1b2320ba5841037fb35 StaticDependenciesID=7b1dc74583a1525d636d1985b654d460 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000022 seconds.
-  path: Assets/Scenes/PlatformingRoom.unity
-  importAddress: Guid(b62ae8ee00bd51b40b7274bb0036eec3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scenes/PlatformingRoom.unity using Guid(b62ae8ee00bd51b40b7274bb0036eec3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8f2347b224a7cd936b582edbf0b7aed1') in 0.0118037 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3498c5e552e0a69b84a1bc32d818b013 DependenciesID=5abaa6c758f1885fe39117c07818c5ca StaticDependenciesID=0dda37a4e3a01c4817a29cd7469989ef 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000016 seconds.
-  path: Assets/Fillefranz/PropMaker/Example Art/Materials
-  importAddress: Guid(380d993c6bfa8b1499c428343a8887fa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Fillefranz/PropMaker/Example Art/Materials using Guid(380d993c6bfa8b1499c428343a8887fa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '396967af76a4357c4fb972d289b2290f') in 0.0043843 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f07deb82954d71ae552ecd7a781cfea6 DependenciesID=33d02b9614b8a5600583c431a4ecd6fd StaticDependenciesID=b8237f2d9068b395601651b61b143939 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Prison/fbx/infirmary_bed.fbx
-  importAddress: Guid(06a9949eefe72264f85b89d3823ee183) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/infirmary_bed.fbx using Guid(06a9949eefe72264f85b89d3823ee183) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '91ebacbf895e7155dbc3944a8fba508f') in 0.0117701 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=991eb92dd194b9d1cecffd6248a25210 DependenciesID=ee30f52461db9885ee593853ad044158 StaticDependenciesID=e94520399c0ecb8eb0484341876db5b2 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000030 seconds.
-  path: Assets/Keypad/Models/KeypadMeshhStandard.fbx
-  importAddress: Guid(b0c342e5c6633a0419605c56eb2963a2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Keypad/Models/KeypadMeshhStandard.fbx using Guid(b0c342e5c6633a0419605c56eb2963a2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ed0c0f0215f652ead06441209383b89b') in 0.0124604 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4e6dcd712ec7535ee0123bb31bbe6472 DependenciesID=7d6933ab17c218483804344ed17e0281 StaticDependenciesID=a037ffb6115061974094e61559d7310a 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 64
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000016 seconds.
-  path: Assets/Sewer/obj/column_iron.obj
-  importAddress: Guid(9098a5cf9a12f6c4aa1b551ffdd5560d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/obj/column_iron.obj using Guid(9098a5cf9a12f6c4aa1b551ffdd5560d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6a440067993cc637238b0c2a86cd7c0f') in 0.0079025 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=661c7b7131a901305d2f59c41cec2c4a DependenciesID=1b88858909b33d58b76871bdbf683e8f StaticDependenciesID=b68fcff4d05ae1a66f274257ea8055d3 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000048 seconds.
-  path: Assets/Sewer/Materials/floor_station 7.mat
-  importAddress: Guid(573a7f7189857134ba5e7e8de0c8a46a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/Materials/floor_station 7.mat using Guid(573a7f7189857134ba5e7e8de0c8a46a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3acb009ed5c002f92fa3ab84583dd164') in 0.0108313 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5a111ef38370230d496603acfcfd6d44 DependenciesID=14b724f636405389737affcf1ce1dd1e StaticDependenciesID=b1755635a694c5459185a4c32252625c 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000024 seconds.
-  path: Assets/Keypad/Textures/Panel_normale.png
-  importAddress: Guid(bc475cadefabcfe4c9b150e47aa6296b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Keypad/Textures/Panel_normale.png using Guid(bc475cadefabcfe4c9b150e47aa6296b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '17028ecf1aef4082919d6f35ad205e70') in 0.0098362 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0bd34bf7b97e97594b8202a7a6e629da DependenciesID=236a338b139f2375576a29dc6e9c9512 StaticDependenciesID=6e8bb6261cc74480b9a9c88a912eb2c7 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000030 seconds.
-  path: Assets/Sewer/fbx/channel_weir.fbx
-  importAddress: Guid(e3cf465f1bfaa6844bbf9093ba0d0288) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/channel_weir.fbx using Guid(e3cf465f1bfaa6844bbf9093ba0d0288) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5a10fd02cd3ec460b18e0f452e98cfc5') in 0.0184399 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=48f2b521b45e1c9c8d54df8e4d9afe82 DependenciesID=f0505ea409fc047687a06c98e9769333 StaticDependenciesID=32d5e5d6ab38e9b5a5cf5198c65257db 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 45
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000016 seconds.
-  path: Assets/Scenes/AdversaryRoom.unity
-  importAddress: Guid(27950714a77e29b45bd533a95a788035) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scenes/AdversaryRoom.unity using Guid(27950714a77e29b45bd533a95a788035) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '709b68736f37fb587288954cf8e4b17a') in 0.0128551 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b1ffac8053f1a22d77b0dfa62230514b DependenciesID=53ee5a155b15ae2cc23b1b4a4d50c0d7 StaticDependenciesID=2a867416ca97f6332704a6c5008f76f1 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Sewer/fbx/railing_channel_short.fbx
-  importAddress: Guid(83565602ed4369143acba874c64449dc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/railing_channel_short.fbx using Guid(83565602ed4369143acba874c64449dc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '152cee9bbfb39548b9b2db57b1142097') in 0.0195449 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fb3cff83724d32b0651d77acedf5e290 DependenciesID=d3d08f9c5f8168cb9721236f45caf629 StaticDependenciesID=143a79cf0af59a0a307d64924f52089a 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000027 seconds.
-  path: Assets/Animations/LeftSewerDoor.controller
-  importAddress: Guid(e93abb0e1a0b1b942a2110b2175cc7d3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Animations/LeftSewerDoor.controller using Guid(e93abb0e1a0b1b942a2110b2175cc7d3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a5654b96ffaf5bad32a0689799d25539') in 0.0070505 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8b31a72a3caec07e345d56e5be061350 DependenciesID=90cba4d477f45357dd4e0b7191ba37ea StaticDependenciesID=8b7c711195b47c856c719a0fe8ae1480 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000028 seconds.
-  path: Assets/Sewer/obj/floodlight_tripod.obj
-  importAddress: Guid(798ac8da393fd0f45bb4f350e1136689) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/obj/floodlight_tripod.obj using Guid(798ac8da393fd0f45bb4f350e1136689) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '84cda64921d30fe925c93329e14d231e') in 0.0080203 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7e872872c14a6da300a3acdcf8c7fed0 DependenciesID=f0b27491a181f3eb0d75ff62cae53600 StaticDependenciesID=35a608a82d15f7d3cf20b4aeddc1e270 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Sewer/fbx/wall_sewer_concrete.fbx
-  importAddress: Guid(a8629879919aa1c40a00d4ca8db617b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/wall_sewer_concrete.fbx using Guid(a8629879919aa1c40a00d4ca8db617b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c5f793a35b2a6ef5b796e986cbd15c9b') in 0.0135739 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fc0fdd007396c5492a41a3c208c11540 DependenciesID=ed5a024791e14e03d9e4fb4608a4f30c StaticDependenciesID=99b11c413e296fd5f5d6553e8630d71e 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000016 seconds.
-  path: Assets/Scenes/PlatformingRoom/Lightmap-1_comp_dir.png
-  importAddress: Guid(90cda6011f8ebd6408d3e161a2cc7182) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scenes/PlatformingRoom/Lightmap-1_comp_dir.png using Guid(90cda6011f8ebd6408d3e161a2cc7182) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '646dcd40eb28d9ff73cb42ad0a20ac5a') in 0.0079263 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1c6190b8537c46e5bb7b72940f01cec1 DependenciesID=fbd0d0a05626454a99ce3c707540ea44 StaticDependenciesID=c06fb95fdfe803a9c396cd147c5da35f 
+  path: Assets/Scenes/AdversaryRoom
+  importAddress: Guid(15239ef4aec37534b97534c8529b9e8d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/AdversaryRoom using Guid(15239ef4aec37534b97534c8529b9e8d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c40e13e17c3428faf28d4d600e44e87e') in 0.0408537 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0a351a4769795c6c1fcc6a322b20d135 DependenciesID=cf42c5c8ee122f4470a128760df6e985 StaticDependenciesID=c6f4fa675e467c68568d727d15a9e53c 
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
-========================================================================
-Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/Prison/fbx/mattress_rolled.fbx
-  importAddress: Guid(38e344c35d5093444892ae6d0dae40fc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/mattress_rolled.fbx using Guid(38e344c35d5093444892ae6d0dae40fc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5c82bfb94c1a6ad75c231bd1eacc068a') in 0.0119619 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a0b5beedd9f7c619ee76024c8ddd98e8 DependenciesID=7f041414eafb11eda2dfc9e08c65370f StaticDependenciesID=8dcd58f541a060c35a6355088c190ee7 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/Prison/fbx/pallet_box_stack.fbx
-  importAddress: Guid(037b3bfdc8b0ea446ae8c7a85c147fdf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/pallet_box_stack.fbx using Guid(037b3bfdc8b0ea446ae8c7a85c147fdf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f2924c773f0c755f530e37f6e7319219') in 0.0102247 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2a389ba97c0beb16e92a0abf616f4df6 DependenciesID=d0b348288ac9656ff04e91e5cbd70b3a StaticDependenciesID=0d9db67971297ed71f3ab9122319c763 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Sewer/obj/fatberg.obj
-  importAddress: Guid(c491af75239efde4dbf45daab08a9bc3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/obj/fatberg.obj using Guid(c491af75239efde4dbf45daab08a9bc3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd057d2aab954a0e59e097ecde819e91c') in 0.0086054 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=00a32f0b9fc4f19791a773d6edd490a3 DependenciesID=e1e6a6df7d6569b9a1d1bacfb2e60966 StaticDependenciesID=457029f1a30ad636410b094bbe498281 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Sewer/fbx/wall_sewer_mossy.fbx
-  importAddress: Guid(d4633188d69dc684d9cc3bc4e281060b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/wall_sewer_mossy.fbx using Guid(d4633188d69dc684d9cc3bc4e281060b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6cdc8817bb8512d80fb29c86f7a8ac14') in 0.0143027 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f047308dc441133296b8d32d7da05457 DependenciesID=b37acc2dd9f48ccfbb8b41c2fea7d423 StaticDependenciesID=0ca14a333802d5ca450c3bab0ba405f8 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000022 seconds.
-  path: Assets/Sewer/fbx/wall_sewer_half.fbx
-  importAddress: Guid(2293485c26ea86f43a98009dacccec3c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/wall_sewer_half.fbx using Guid(2293485c26ea86f43a98009dacccec3c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c1f7addffeb005197d6c5341160d5afd') in 0.0152583 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8053f2b2eb1cdf1208fad1792e5fd1c3 DependenciesID=1e4b7b3db8c71417ad09e8763765d57e StaticDependenciesID=c8af9ca7283842c41c786795761a76b6 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/Sewer/fbx/floor_setts.fbx
-  importAddress: Guid(8d2f2f06da2b5064596a74a6263c4282) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/floor_setts.fbx using Guid(8d2f2f06da2b5064596a74a6263c4282) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2bf87eb5d16e85917bbaea8d4e6136ab') in 0.0131318 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=163b830c958419803c89727ff0ef1631 DependenciesID=2bb482bbeaa744828d49d8b19b061f97 StaticDependenciesID=b647877cb1e5c2d1a2b5b4a8a6fed02e 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/Prison/fbx/yard_fence_4m.fbx
-  importAddress: Guid(58af61af64febcb4490d948f1ab088bd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/yard_fence_4m.fbx using Guid(58af61af64febcb4490d948f1ab088bd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8308c6ec7eb8a2e2ec231aac67b526aa') in 0.01138 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=763942e77758bdb961d35c3cce5cb05f DependenciesID=68474f22cf7bd70b47cda3cbcb227fa3 StaticDependenciesID=92c58e3ff4614e98ae6ce1e91e1eacb6 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Sewer/Textures/wall_station_dado.png
-  importAddress: Guid(9c6d046aa5a470a47a504b96db68f290) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/Textures/wall_station_dado.png using Guid(9c6d046aa5a470a47a504b96db68f290) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'fe4b1192b8da080b1af68f383e0e6b52') in 0.006936 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f48da5598e05070facc9b0b48b9ae16a DependenciesID=50c7bde63c673d5f7daaba215a747bcf StaticDependenciesID=8127da8c19cf8544a61db15aad0e6b81 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/Sewer/fbx/ladder_channel.fbx
-  importAddress: Guid(e6638013fda403948b89e8b2292e7510) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/ladder_channel.fbx using Guid(e6638013fda403948b89e8b2292e7510) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6eb42a981f3b1eacb702fbc53357542e') in 0.0139751 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8e2dfca4c76f1f5c9bacebb626f5f4f6 DependenciesID=a11b6af05bb01862b97b45b1c72d7d89 StaticDependenciesID=dce126678893c91c2c20426299815811 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/Sewer/fbx/wall_sewer_wide.fbx
-  importAddress: Guid(fa2e8b0d9bac3be448b027daed0fba21) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/wall_sewer_wide.fbx using Guid(fa2e8b0d9bac3be448b027daed0fba21) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8f2a08b89dbbb7262b39e49b79c62521') in 0.0143747 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c6f0d8c98b061d81f4debd3f42ea6a1c DependenciesID=1cc64f55d5f5ecbc996472e8e7e97c50 StaticDependenciesID=f7458fc1c5e877934009e4381440ab0a 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 30
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Keypad/Scripts
-  importAddress: Guid(d817fc3aade24294f8970f9aab524c16) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Keypad/Scripts using Guid(d817fc3aade24294f8970f9aab524c16) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd6a7051a958f615ecce0054164d464b6') in 0.004997 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a911ae9e65282e20b9d5f686c3525627 DependenciesID=7ad446412b39e0c0565988a49ae41ac9 StaticDependenciesID=3cd6c531440a2a9929ab6a4ca7dca8aa 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000016 seconds.
-  path: Assets/Sewer/fbx/steps_channel.fbx
-  importAddress: Guid(bec16daf94fa0b3408c7f1bb8752008e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/steps_channel.fbx using Guid(bec16daf94fa0b3408c7f1bb8752008e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ee8705cf2a5ca80e61dbe2813f3ef69c') in 0.015521 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=95b9cd108a7a12bdf2b3d88c72b70344 DependenciesID=09d67ab7e4f4c05d1987635e4b126c87 StaticDependenciesID=da5f1deb92c9dd00e48dec1b284d565c 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Prison/fbx/mirror_polished_steel.fbx
-  importAddress: Guid(bbfe0b0419853104ea90ae25994c9a47) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/mirror_polished_steel.fbx using Guid(bbfe0b0419853104ea90ae25994c9a47) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e13922e21dc40e9661101b3a0a85be47') in 0.011363 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=89e2dd74310161fdf1979af1d15214ab DependenciesID=062160a6b0e2b2b774415b83b6433a0c StaticDependenciesID=32e87ab5354e6eddb0a5cfa1f3f9c39e 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000060 seconds.
-  path: Assets/Sewer/Materials/floor_station 4.mat
-  importAddress: Guid(549ec0f21a890f4499fa2ecc0f0731ba) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/Materials/floor_station 4.mat using Guid(549ec0f21a890f4499fa2ecc0f0731ba) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e7e5d33f03dd003c26070d2a7292dd47') in 0.0071254 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c3193fbe44179e49908c4ee2085c614b DependenciesID=7c2492dfee2cedfd1e421e99179c29b5 StaticDependenciesID=0a7eb2455ec941930144b2c5f4841294 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Sewer/fbx/water_drips.fbx
-  importAddress: Guid(6282624d27f2400479a1adddfdd20210) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/water_drips.fbx using Guid(6282624d27f2400479a1adddfdd20210) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f10ee5968b0c7942ceee4be355223093') in 0.0197488 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=af477eb9c97e2dd90542726cb2d60755 DependenciesID=c41dec858f37208e5107b00981d92cf5 StaticDependenciesID=4eb15f93553d313235a1ffd68c59014d 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 26
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/Sewer/obj/wall_sewer_low.obj
-  importAddress: Guid(c16448b3c7d618546ad5bb1fa94d7402) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/obj/wall_sewer_low.obj using Guid(c16448b3c7d618546ad5bb1fa94d7402) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e3f0339c07129f63cac57a692ba8103f') in 0.0091466 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5641c8642f3103be19b3d5c11b37931a DependenciesID=c0fcce45463e76fc9ca9d0e8a233c0de StaticDependenciesID=9f8edd816e048e06144dc6925e59894f 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000066 seconds.
-  path: Assets/Sewer/obj/planks_stack.obj
-  importAddress: Guid(db01964cbb2d8e24f86f5010c217d14a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/obj/planks_stack.obj using Guid(db01964cbb2d8e24f86f5010c217d14a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e84df70d74682083e38fda94c9f3c863') in 0.0081931 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5e7b594b4d7156256c6ca249966f6e87 DependenciesID=39f2326775d919b4558f4b9fe4888d71 StaticDependenciesID=107ea3b27449edffa599da63c14395a4 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/Sewer/fbx/water_trickle.fbx
-  importAddress: Guid(1f3e6312f865125498dd9dba3626b5e8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/water_trickle.fbx using Guid(1f3e6312f865125498dd9dba3626b5e8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a0f66af73f8acf34fc189f7d01a0d849') in 0.0140457 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=89785f6ee88731dcb1339d4af15d2a26 DependenciesID=c99f81cdcd3fd4bfd1379e5720b45bb7 StaticDependenciesID=97b314aaa4438144ac67610dc4d58a8d 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Prison/fbx/yard_dumbbell_rack.fbx
-  importAddress: Guid(fbf0d8ff0b6be6b429c86390bb8eacdd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/yard_dumbbell_rack.fbx using Guid(fbf0d8ff0b6be6b429c86390bb8eacdd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'adf19aed5f02a56aab4e6fc9d75687bc') in 0.0108077 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=02ec60b912119eb63337e3c6b0f080db DependenciesID=67f097c42c20d0ee3bdd1f768e1ec5e6 StaticDependenciesID=24e07bd1b73659333b3a1bf46a8f0109 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Sewer/fbx/wall_sewer_portal.fbx
-  importAddress: Guid(fd30cfdba491b5840a434f0155ad38af) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/wall_sewer_portal.fbx using Guid(fd30cfdba491b5840a434f0155ad38af) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9b66686d71b07b98d689f22e135df9ad') in 0.0271376 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0fc8340f734d977d3255e20654c3bb71 DependenciesID=b3ca531c124ca6a1e1b8cc0b88c10c86 StaticDependenciesID=f2f9a5e1b76b4256cd24ca74ac8cee62 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 125
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000023 seconds.
-  path: Assets/Sewer/fbx/hoist_gantry.fbx
-  importAddress: Guid(a0e799726f61741498a7e9f4529a050f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/hoist_gantry.fbx using Guid(a0e799726f61741498a7e9f4529a050f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '48671aa38819bc23f5ecea71a61348ad') in 0.0160989 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3211ee6b0d12b848dba536dbf3b04c45 DependenciesID=9d0f19a9b5186cf5f2a45278b48017f3 StaticDependenciesID=804a25ab727978b85334cbe0503638e5 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000026 seconds.
-  path: Assets/Sewer/fbx/wheelbarrow.fbx
-  importAddress: Guid(b217fb27f3cf3c44db6c25e9a43d793f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/wheelbarrow.fbx using Guid(b217fb27f3cf3c44db6c25e9a43d793f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0c843eed55c12424a78cb164a659621c') in 0.0120209 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=86bddb75a36685e0fbdda79681fad21d DependenciesID=f5140e3407f74a428a1edcdeca6fdced StaticDependenciesID=16bcebcce424823d89c9ff2a8da9c73a 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000024 seconds.
-  path: Assets/Sewer/fbx/shopping_trolley.fbx
-  importAddress: Guid(9f2acd9f04c678940a758b648b85a867) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/shopping_trolley.fbx using Guid(9f2acd9f04c678940a758b648b85a867) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e6fe59ba60121af26318d44cdd8bcfee') in 0.0130929 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d89ed2ab9fcf051bb14bbf3ac423e3b0 DependenciesID=7d75be2ffb0d7fac2629d58fe5ba9634 StaticDependenciesID=056576b3aa1349eeeae9821e64174adc 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Sewer/obj/floor_sewer_gully.obj
-  importAddress: Guid(4b1c5c721ed9feb4b94b7b080bd255e8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/obj/floor_sewer_gully.obj using Guid(4b1c5c721ed9feb4b94b7b080bd255e8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'afd988655ac9d73b8a1862915ca4b3ff') in 0.0098428 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=49138a34ea8bc0c01536d9a082382e30 DependenciesID=d26bc7402f179b13cd12773703209d61 StaticDependenciesID=fa47186b7ebc2286e627b609c9167804 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Sewer/fbx/bridge_planks.fbx
-  importAddress: Guid(18164f10dd3ad5241ae65bff593f6471) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/bridge_planks.fbx using Guid(18164f10dd3ad5241ae65bff593f6471) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e6acb135bc176730e8d40402f4d21186') in 0.0133826 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bbc288965312b4273bd66fcdf1c468c8 DependenciesID=4d2cc298442cb3dceaa92b1bb7e89d48 StaticDependenciesID=233346faa7fcb9717307026fd6e59ca7 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000034 seconds.
-  path: Assets/Prison/fbx/workbench_2m.fbx
-  importAddress: Guid(7b03eef2d3dbb84489160545d484d43d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/workbench_2m.fbx using Guid(7b03eef2d3dbb84489160545d484d43d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2df274695c8a348d91a668e055244d0d') in 0.0110503 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4eb96ceb6f9c574bc5f550d179c4c52a DependenciesID=4398fdf4dda1f5098e044ff442c3bec1 StaticDependenciesID=db51532b2536239c939c6a1e6dad3e19 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000022 seconds.
-  path: Assets/Sewer/fbx/water_channel_foul.fbx
-  importAddress: Guid(104a5576d1672764c893aa5c06b61707) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/water_channel_foul.fbx using Guid(104a5576d1672764c893aa5c06b61707) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2e615d24d1f84dbf094d58b4e0e320dd') in 0.0131289 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b01ec8bc3e25e76d5f55aeb2d46d1d89 DependenciesID=3e43170b2eb4bc65819c2a5fbab7a1e9 StaticDependenciesID=1bc6ad7c283ed4b981f3b108afec602f 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000023 seconds.
-  path: Assets/Keypad/Scenes/ExampleScene/Keypad_DoorExampleScene_Standard.unity
-  importAddress: Guid(7545ade6af7fc914d8e5bdb74efcb437) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Keypad/Scenes/ExampleScene/Keypad_DoorExampleScene_Standard.unity using Guid(7545ade6af7fc914d8e5bdb74efcb437) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '527007ec19ff444f837cd84febc47e12') in 0.0050589 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=80816837af3fc5337245fa4ee6af63f3 DependenciesID=a04f0d0c8349b4b960c7323af23d1fe7 StaticDependenciesID=464a013f654825073e330082df8b582f 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Sewer/obj/lifebuoy.obj
-  importAddress: Guid(3db28a62ceaabcb43961e2f823c29944) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/obj/lifebuoy.obj using Guid(3db28a62ceaabcb43961e2f823c29944) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a57a89120bf42d43b4f84757268df843') in 0.0079371 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=245414241a40c6ee3bf12e17cc8d1e03 DependenciesID=f4d00e8e415ea74d6dd09f3816e38b93 StaticDependenciesID=78d1efc3557b04598090cf69c5e6c2fd 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000028 seconds.
-  path: Assets/Prison/fbx/wall_door_open_4m.fbx
-  importAddress: Guid(f699f5e546b5f8042a957f2b308e1d98) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/wall_door_open_4m.fbx using Guid(f699f5e546b5f8042a957f2b308e1d98) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '145d4de978bc41a9ed07ebc7dbd3a8d1') in 0.0109762 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ae1c9de46764f4fca200f7f1b669fbe8 DependenciesID=87846375ecec7dbe2330153b5bb806b3 StaticDependenciesID=2dc333ac1a96bdcf1db2588b26c9508b 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Sewer/obj/channel_end.obj
-  importAddress: Guid(a9e37fcd3b6e13a4ca99258f631481ff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/obj/channel_end.obj using Guid(a9e37fcd3b6e13a4ca99258f631481ff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e734d5faad8f2ca25f23166ae1b957f3') in 0.0080082 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=aa9fb803356f20b004f136de02bb311f DependenciesID=6bd1eacb542090046e1c45c894dd94fc StaticDependenciesID=ce7da41774de6cb568973230c1f6cb70 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Prison/fbx/wall_solid_2m.fbx
-  importAddress: Guid(cc962611f6806eb4fafa7cd8b460aa57) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/wall_solid_2m.fbx using Guid(cc962611f6806eb4fafa7cd8b460aa57) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0ae1db0d90ec1c11f3f8ee8c93e50d62') in 0.0111716 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d0a0a3076e3e6c246dfbfbbb6ad991dc DependenciesID=4e9cd942ef438ceb6690d6f70f8f2345 StaticDependenciesID=9a5c3d38e5e9c2a2c3019f97fd8619ea 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000022 seconds.
-  path: Assets/Sewer/Materials/channel_bed.mat
-  importAddress: Guid(3b7b95dea58b5414dae2f6f0a576882f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/Materials/channel_bed.mat using Guid(3b7b95dea58b5414dae2f6f0a576882f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '506e465f56d53339e690c0f6489029ce') in 0.1351413 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5b350fedc7b0470e2854366f035f4b0f DependenciesID=cc2550f171b5a854fec41b7ea3ee37e0 StaticDependenciesID=dc29e9be5bf32cfae937fa8bd7ef6cc2 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000027 seconds.
-  path: Assets/Keypad/Materials/Urp/exampleScene-pillarMaterial-urp.mat
-  importAddress: Guid(6eefda045c2568548bc5a0c797e41f46) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Keypad/Materials/Urp/exampleScene-pillarMaterial-urp.mat using Guid(6eefda045c2568548bc5a0c797e41f46) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0b7151f739408f86313906cf33e27449') in 0.00691 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=84debda6417f8f743b885858ff363edf DependenciesID=17d32352d3611b1ffc941846165e342b StaticDependenciesID=d51440ee1e57995001a4ade38a7ed94f 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Fillefranz/Tools/Tools
-  importAddress: Guid(26d97111753af9a4ea08c0b66e2029a8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Fillefranz/Tools/Tools using Guid(26d97111753af9a4ea08c0b66e2029a8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '514c635348a35e48ebdee125bd243c9f') in 0.0043449 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3a20055b515da3958baa5fece3c1c7ed DependenciesID=98774e9880e74669d2cbf7fa5e2c2f15 StaticDependenciesID=2baad5d83b9018864cfe7ebc704c39f6 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Sewer/obj/isolator_sewer.obj
-  importAddress: Guid(8de92fee341fc2b42b0a1541cb694ea7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/obj/isolator_sewer.obj using Guid(8de92fee341fc2b42b0a1541cb694ea7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3459ee85df8d5b113152483ff2752257') in 0.0087448 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b479c9e4e04e3e147d68559caae87f91 DependenciesID=faf1216680025f6d506905cef70f343a StaticDependenciesID=1184896b8a1bce027619895c0fecfc2a 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000016 seconds.
-  path: Assets/Sewer/fbx/telemetry_cabinet.fbx
-  importAddress: Guid(c445ca86df62c7242bf0bb967091cd98) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/telemetry_cabinet.fbx using Guid(c445ca86df62c7242bf0bb967091cd98) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3238c477c5567b1dc0a9eafdb2f5eb22') in 0.0150971 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1d47c5f049fd1f06d12343756c3dd36b DependenciesID=da94dd77d8fa26be670a87c70bf37666 StaticDependenciesID=f5ca08baf941f798c708592dd8c6a586 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000026 seconds.
-  path: Assets/Sewer/obj/level_gauge.obj
-  importAddress: Guid(def42244f877f784d8a39e256803bc5f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/obj/level_gauge.obj using Guid(def42244f877f784d8a39e256803bc5f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f1893352a5aba11a1ec9cf0206580ec1') in 0.0101765 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5b9488de8284bdfe58c9997e6d5c2069 DependenciesID=a349f6f06776b5bced7bfb81497c6587 StaticDependenciesID=1c38dcec03836aa629418a7dbb16f54d 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000028 seconds.
-  path: Assets/Keypad/Materials/Standard/exampleScene-floorMaterial-standard.mat
-  importAddress: Guid(0da15503245e91f46a9381aae3dd01fc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Keypad/Materials/Standard/exampleScene-floorMaterial-standard.mat using Guid(0da15503245e91f46a9381aae3dd01fc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '239f3abb9afd07279d4cb999c834ad70') in 0.0075438 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4a3f5b9303029e83e7f05ebab79d30c1 DependenciesID=15663e2077900aa421bcb8f2ab494533 StaticDependenciesID=07a01995bb240471e7a95fd825d235bd 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Sewer/obj/drum_sewer.obj
-  importAddress: Guid(60caa20774ae1ee4fa3cbe065fbcf10a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/obj/drum_sewer.obj using Guid(60caa20774ae1ee4fa3cbe065fbcf10a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'cdcc48fcd157141631afc235298fd43b') in 0.0094771 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2a4b51a74bfe8660a19aee1a2484e725 DependenciesID=e6582148ef9575c0ee4bea89b5fcd11b StaticDependenciesID=5ef41b4b66d06f52c28258c76fffc9d3 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Keypad/Materials/Standard/exampleScene-wallMaterial-standard.mat
-  importAddress: Guid(40ee6a0a5af919c4b85499090ff60810) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Keypad/Materials/Standard/exampleScene-wallMaterial-standard.mat using Guid(40ee6a0a5af919c4b85499090ff60810) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7ec4c8bcb52ed8a405f204b5e22fa935') in 0.0060261 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=95019abca4529a2c6f11f5104f6b389f DependenciesID=cf43a6d9b312b9ffb895eada1eb8a1ae StaticDependenciesID=4471b0262ec2f3361b2beceec48d7af4 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Sewer/obj/column_sewer.obj
-  importAddress: Guid(3181dfd864de8004bbde6d64e5dc03bc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/obj/column_sewer.obj using Guid(3181dfd864de8004bbde6d64e5dc03bc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e690e5c3a5c44a14526741b87737bb6a') in 0.0079742 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b975c9a1ccffa609edad8dfd6b9a8f31 DependenciesID=25d1a5e1b2ebc24ace5f490856fb16ed StaticDependenciesID=8c447c6ef0ed671b266323f313fd88a5 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000027 seconds.
-  path: Assets/Prison/fbx/yard_fence_gate_door.fbx
-  importAddress: Guid(241a79aa626811a4f8ca62d15027438b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/yard_fence_gate_door.fbx using Guid(241a79aa626811a4f8ca62d15027438b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5bb7b60ffb4cd7c9f4e577d947fe584f') in 0.0128259 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a1c6b36c765847cd52d06074d7d94060 DependenciesID=6ac3c0fbf81a57ea7465c58a0e9f50f3 StaticDependenciesID=27faf6381bec8d82e7e98eaa6091888e 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Prison/fbx/yard_curb_4m.fbx
-  importAddress: Guid(9496db65d5c1be640b532ea2f460f1a4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/yard_curb_4m.fbx using Guid(9496db65d5c1be640b532ea2f460f1a4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '49d6a3a04f0da826c15bd8491be9e672') in 0.0103759 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4dfa41feaccc38a41142ed35798a2e77 DependenciesID=846fd84bf5eb323a99f9aa01dea8d26f StaticDependenciesID=435bd9f01e689c84af4dd210ea32763f 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Skybox
-  importAddress: Guid(55ae9d9227fe6c34d90d4fa7cedbfa85) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Skybox using Guid(55ae9d9227fe6c34d90d4fa7cedbfa85) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '882e03ee48d84d4318cd1ca48058d2ff') in 0.0040816 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d1c1f6e38f51d33bfa61bb24c3bceebc DependenciesID=c48a45c433ff29b6c0ee68fc096f22df StaticDependenciesID=20f00b0a68d984443240376f3ea72760 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Sewer/fbx/door_sewer.fbx
-  importAddress: Guid(7e17664e7561acd4bbe03c85adf79628) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/door_sewer.fbx using Guid(7e17664e7561acd4bbe03c85adf79628) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'fe8fd33ba62cedeea493334d170300c2') in 0.0150167 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=01ee1c09010f8821c0583a2172e0c108 DependenciesID=6ae919ac7b615aee0a740fb55f301ba0 StaticDependenciesID=3a1cc6889a7e0058fc529543b91cd1a5 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 31
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000032 seconds.
-  path: Assets/Prison/fbx/yard_floodlight_pole.fbx
-  importAddress: Guid(de45e41ef5af7a847b799e9b42b13594) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/yard_floodlight_pole.fbx using Guid(de45e41ef5af7a847b799e9b42b13594) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7633401c6e25b503f740058359b7a3b3') in 0.0147836 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=14daffa1a2312d16d228c544e10b9a07 DependenciesID=ae9d361fba823662c02bd1570389dfa3 StaticDependenciesID=6fa4ce11a15cd16a155f2db1fd3cbd4d 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Sewer/obj/pipe_clay.obj
-  importAddress: Guid(080b2ecbfa420b14486d8d13394b281c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/obj/pipe_clay.obj using Guid(080b2ecbfa420b14486d8d13394b281c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8beee98519e02b93992143841257a316') in 0.0079654 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=be51247986677273c2762b251f0d57a8 DependenciesID=11d0ecb71a72f15c43b5f5243dd0e733 StaticDependenciesID=ce7e545fe85493c5bfe2eed7bef8d97b 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Sewer/obj/wall_station_wide.obj
-  importAddress: Guid(afdcd2da3aabd064ebb80d452da449b4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/obj/wall_station_wide.obj using Guid(afdcd2da3aabd064ebb80d452da449b4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'dccafaa9591cb1307e97bfba15e94fbd') in 0.0083717 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1f9ea4b8f50f3c83dec1584542dd712e DependenciesID=c62a8a07e74a8213641916d2243e54e5 StaticDependenciesID=cbcd191bfbbd1bbd470fddd65db26965 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Prison/fbx/holding_cell_bench.fbx
-  importAddress: Guid(8efba55ab179828438c1e637b7f75aae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/holding_cell_bench.fbx using Guid(8efba55ab179828438c1e637b7f75aae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'da8be537ecfa1a3cf8f2f3f64d8f3f06') in 0.0125986 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c28e711b4e6c61d62f7b698bc3d69800 DependenciesID=b219c5af713892407364f8aea669df2f StaticDependenciesID=3e7ebfee23473175c4f3a8422b1b6db7 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Prison/fbx/perimeter_guard_dog_kennel.fbx
-  importAddress: Guid(4b2adb2adddc875488020c11337b4dbe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/perimeter_guard_dog_kennel.fbx using Guid(4b2adb2adddc875488020c11337b4dbe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '971974acd61b220c0750443b5f31ecc9') in 0.0103333 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=84fd9a4145747b9e8e3f84980f26904b DependenciesID=ecbddc76d1a860a4ace37635f684906e StaticDependenciesID=077dc236e2dd95c7f746d391d8464f50 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000032 seconds.
-  path: Assets/Sewer/obj/wall_station.obj
-  importAddress: Guid(4449ab613b72cdb4eb1298d007b18d58) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/obj/wall_station.obj using Guid(4449ab613b72cdb4eb1298d007b18d58) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'cb9e16f68630b0eb721537d152f75772') in 0.0079188 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9804eb536ad3cabba8469096890c33c0 DependenciesID=c424d19287eb4599640c55ed795e8649 StaticDependenciesID=04a868a46f6a875338c2d21214abae2d 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Sewer/obj/ceiling_sewer_grate.obj
-  importAddress: Guid(a9cd56db25f25a3418cfe8c9a286c7ff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/obj/ceiling_sewer_grate.obj using Guid(a9cd56db25f25a3418cfe8c9a286c7ff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'afa1e16c27e73e6d41c84fd298098c07') in 0.0130264 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=117f3a0b2f43e84707a42eae3b41a949 DependenciesID=885f79ffbf6ec94a11ee79e16d18702b StaticDependenciesID=40118b3c85b90dc36a2c95b5c3c737bc 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Keypad/Materials/Urp/exampleScene-doormetal-urp.mat
-  importAddress: Guid(c98f32f9608439e47825093a88832f42) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Keypad/Materials/Urp/exampleScene-doormetal-urp.mat using Guid(c98f32f9608439e47825093a88832f42) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1aab00799adefa37fdebed75bff216e4') in 0.0056865 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=57bf9edd63c18ea107ad60bc4527abba DependenciesID=5bfc2da32481081ee0e9314b9ea2a23f StaticDependenciesID=a56c73bcfcb44f6b2caf361cd65b6b9f 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Sewer/fbx/sludge_pile.fbx
-  importAddress: Guid(58d3544fbb6a09f49a6947369166a944) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/sludge_pile.fbx using Guid(58d3544fbb6a09f49a6947369166a944) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '20530973b43c1363751aaf209fec02fb') in 0.0133352 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d7ad0f90bca3080c0f15b458b0e7945c DependenciesID=7a8830be4d116e18a7ef032c1cc0a0dd StaticDependenciesID=ebc1b5692955c1d5092a6e24e6564741 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/Prison/fbx/stairs_steel_2m.fbx
-  importAddress: Guid(c1e673bf4d0448d4bb27607ce08baae8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/stairs_steel_2m.fbx using Guid(c1e673bf4d0448d4bb27607ce08baae8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4bef957f7b318e3566f14f053db152c3') in 0.0127926 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=57eb7ebfd2a6c11a12fe9ad76a554141 DependenciesID=be67499bb5e28c53246d147706ebbd22 StaticDependenciesID=2087721374032338ab5a4e9551828c76 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000036 seconds.
-  path: Assets/Sewer/obj/tunnel_sewer_stained.obj
-  importAddress: Guid(70e9c4e14db4657439e05ff5b7948c96) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/obj/tunnel_sewer_stained.obj using Guid(70e9c4e14db4657439e05ff5b7948c96) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '835ccc4bccfd1eeb2203bbcf031df6b4') in 0.0098881 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ebd321fac57db133eb2f7953dd1b9f1a DependenciesID=253f0cda26c51bad537085687a0d0ed4 StaticDependenciesID=0ebba30a1af573776cc2527a8e7aed35 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/Sewer/fbx/tunnel_sewer.fbx
-  importAddress: Guid(9966efdae4955d9498facf6a8f75f020) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/tunnel_sewer.fbx using Guid(9966efdae4955d9498facf6a8f75f020) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '72ba6d453367b907d7ab94f7c28833ec') in 0.0167841 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=493be2d3ebf0895083af5074244ceb3f DependenciesID=0dacce86cf699f2cf4b8f7d07a6f1c53 StaticDependenciesID=15136f5c9e940ff8691e225c342f4b9e 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 50
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/Sewer/Materials/ceiling_bunker 1.mat
-  importAddress: Guid(44963b2f609294b46804b559f3c05c09) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/Materials/ceiling_bunker 1.mat using Guid(44963b2f609294b46804b559f3c05c09) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7debf78b0571464c71985f90268436d2') in 0.00725 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0aa9ab3e049487206d28329429564c98 DependenciesID=7b0524bc13304db91a1ef44f5852478f StaticDependenciesID=9fffc1f510352e30a384e8b010ecef7f 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Prison/fbx/control_console_3m.fbx
-  importAddress: Guid(ce85c1a4b4cca3f458798ca8f585c6f7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/control_console_3m.fbx using Guid(ce85c1a4b4cca3f458798ca8f585c6f7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6f1971d5b9e0f3de7a461d28f2a3933e') in 0.0121619 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=92f056b8d41130ec4c1e15729ff760f4 DependenciesID=3d1cbdec70a1bf8e780af076f7131c3a StaticDependenciesID=43561b7910767a7f40bb8d29ac867b23 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000040 seconds.
-  path: Assets/Sewer/Materials/wall_sewer_concrete.mat
-  importAddress: Guid(473211ada9ca9d541a4cfb4d3eeca54b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/Materials/wall_sewer_concrete.mat using Guid(473211ada9ca9d541a4cfb4d3eeca54b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f4687c1cdcbf4850aa142ca62e60c297') in 0.0091182 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3184f36f4dece5adcfd2a45893d0a509 DependenciesID=8230d8d3c264b95027f1ec529272730e StaticDependenciesID=f1c6a925b595e6ad71b383ee8b307d4f 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000024 seconds.
-  path: Assets/Prison/fbx/chapel_window_coloured.fbx
-  importAddress: Guid(cb0850eccff23a142b9c98ff05e2add6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/chapel_window_coloured.fbx using Guid(cb0850eccff23a142b9c98ff05e2add6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b8e96df839748ae1355e67c6e44a66a0') in 0.0131753 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=97c82c03b5ca1c607377302cc48afea1 DependenciesID=e6e1f172da7dab452f457e46711d0946 StaticDependenciesID=501865c72ee6b00cc8c85662528103f7 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000028 seconds.
-  path: Assets/Prison/fbx/lathe_machine.fbx
-  importAddress: Guid(a58e3a391f0773a45a3165abc03b5ce7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/lathe_machine.fbx using Guid(a58e3a391f0773a45a3165abc03b5ce7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8664416b175068cb2450dee552015ede') in 0.0260105 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d36a3f70739d8f38b099ae2fef39c402 DependenciesID=feb0463269954fef4fabcece06fb34f1 StaticDependenciesID=98ffed799ea28c45b0a304ce83e48c1a 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000027 seconds.
-  path: Assets/Prison/fbx/washing_machine_big.fbx
-  importAddress: Guid(7e030224d6f5cc943aaa29dab9b9271f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/washing_machine_big.fbx using Guid(7e030224d6f5cc943aaa29dab9b9271f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '79d0c26cf2218ed6dd5d91d57325fabe') in 0.0152622 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8c6d10abf24d3d3e4d370e5ac7fd953f DependenciesID=80f651319c8748776d7c6a16adb2d6df StaticDependenciesID=87c3405fc11ff60b9ca3dfdae99eb1d1 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 12
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000053 seconds.
-  path: Assets/Prison/fbx/drill_press.fbx
-  importAddress: Guid(bfb0f7d1d6277d0408cfaf6d4f767df9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/drill_press.fbx using Guid(bfb0f7d1d6277d0408cfaf6d4f767df9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f9085fad9fe6b73b9663fa719d6f26c0') in 0.0140572 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4582da5b9bf24984e974d3572c92c321 DependenciesID=28475ce34ab7441534c57b925fd2f4ad StaticDependenciesID=636ae81267e278270a6f63f90b88ab1c 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000024 seconds.
-  path: Assets/Sewer/fbx/wall_sewer_inlet.fbx
-  importAddress: Guid(03e18542a31120a4c9f796cef82f0e37) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sewer/fbx/wall_sewer_inlet.fbx using Guid(03e18542a31120a4c9f796cef82f0e37) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '220f497f61af9e85eeb55745cc20b11b') in 0.0206614 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=29cd612e3a64d9c596b8e6639b138df6 DependenciesID=0bf98d55b77cde2472739c9a704398ab StaticDependenciesID=25f8e64b95adc0cc377a1369dc12dbdc 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 40
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000050 seconds.
-  path: Assets/Prison/fbx/metal_detector_gate.fbx
-  importAddress: Guid(a28443c8ae3c3924ea5ec656be2b8c69) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/metal_detector_gate.fbx using Guid(a28443c8ae3c3924ea5ec656be2b8c69) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '360498a504e13dc0c4ff391ccf54d828') in 0.0191182 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=967d64254a2d03c00936fa8caab78ba8 DependenciesID=02d035dd516b684133a5ed248783a841 StaticDependenciesID=19a5bc5f4764406941df037e39f2cf54 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000039 seconds.
-  path: Assets/Keypad/Scripts/KeypadButton.cs
-  importAddress: Guid(e2ac5d48f7ac3dd4c942c39754704854) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Keypad/Scripts/KeypadButton.cs using Guid(e2ac5d48f7ac3dd4c942c39754704854) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '805dc11c5d2731c734d85e1f508c3267') in 0.0113372 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e404386976d99a914fc5a4a542d634fe DependenciesID=7304d3a99ad63d609507f760c3be9f5a StaticDependenciesID=390a5523c8ba26ec45b5127c7c9e7cde 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000053 seconds.
-  path: Assets/Prefabs/Note.prefab
-  importAddress: Guid(ff589e686a2e6124fbf9456881603c3b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prefabs/Note.prefab using Guid(ff589e686a2e6124fbf9456881603c3b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '251ca9ab5b587ecadd5cb86b8aabfb41') in 0.0977131 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=158d72ec41f09bf203ec57c0829f2ecf DependenciesID=0b667f05d90a5e9bd778bbbf04d1276b StaticDependenciesID=676ee152e9a79443b4876b7b72e1963f 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 19
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000022 seconds.
-  path: Assets/GuardAnimations/Ch15_nonPBR@Punching.fbx
-  importAddress: Guid(5703890f38539de48ad6431cb8fe4fcc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/GuardAnimations/Ch15_nonPBR@Punching.fbx using Guid(5703890f38539de48ad6431cb8fe4fcc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7193f828eef9f38234d335ebda0d6771') in 0.023633 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bf0c2ee72835624ce7b2cb7630febee8 DependenciesID=a34d54ab77fa3177f348e8299fe45616 StaticDependenciesID=3af6b000da807e11102302ba57d74fec 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 141
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000025 seconds.
-  path: Assets/Prison/fbx/visiting_table_open.fbx
-  importAddress: Guid(ccf415837af0a19428e113706f2cd48e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prison/fbx/visiting_table_open.fbx using Guid(ccf415837af0a19428e113706f2cd48e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '520d868fee1fe8fb8651e8ece6833788') in 0.0170029 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c3be64251c24b34262e5e8c1ab10c1e7 DependenciesID=742301ffbdfdbda106fe21d2725c9d48 StaticDependenciesID=dbacdbaf7da2ba3601b1b8a881b0452d 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
-AssetImportWorker is now disconnected from the server
-Process exiting
-Exiting without the bug reporter. Application will terminate with return code 0

@@ -3674,6 +3674,14 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1260938798518618253, guid: 075d05b131fba9140a252c2c711b02c1, type: 3}
+      propertyPath: redBox
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1260938798518618253, guid: 075d05b131fba9140a252c2c711b02c1, type: 3}
+      propertyPath: blueBox
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1260938798518618253, guid: 075d05b131fba9140a252c2c711b02c1, type: 3}
       propertyPath: leftDoor
       value: 
       objectReference: {fileID: 1218665765}
