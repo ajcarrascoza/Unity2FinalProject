@@ -6,6 +6,12 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/Tutorial.unity
+    guid: 086d76b5a70e78941be878f527ba0b27
+  - enabled: 1
+    path: Assets/Scenes/AdversaryRoom.unity
+    guid: 27950714a77e29b45bd533a95a788035
+  - enabled: 1
     path: Assets/Scenes/PuzzleRoom.unity
     guid: d655e92bc4e0423448e0dccfe6f37868
   - enabled: 1

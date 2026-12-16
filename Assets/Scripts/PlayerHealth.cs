@@ -4,6 +4,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
 using TMPro;
+using UnityEngine.InputSystem;
 
 public class PlayerHealth : MonoBehaviour
 {
@@ -11,6 +12,7 @@ public class PlayerHealth : MonoBehaviour
     public float playerHealth = 1;
     public float currentHealth;
     public TMP_Text Status;
+
     // Start is called before the first frame update
     void Start()
     {
@@ -26,6 +28,7 @@ public class PlayerHealth : MonoBehaviour
         if(currentHealth <= 0)
         {
             Status.text = "You Got Captured!";
+            GetComponent<FPMovement>().enabled = false;
             StartCoroutine(Respawn());
             //Player Dead
         }
@@ -33,6 +36,6 @@ public class PlayerHealth : MonoBehaviour
     IEnumerator Respawn()
     {
         yield return new WaitForSeconds(2.5f);
-        SceneManager.LoadScene(2);
+        SceneManager.LoadScene(1);
     }
 }
