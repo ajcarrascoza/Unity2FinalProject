@@ -25,7 +25,7 @@ public class RaycastFromPlayer : MonoBehaviour
     public Animator rightSewerDoor;
 
     
-    
+
 
     // Start is called before the first frame update
     void Start()
@@ -81,10 +81,13 @@ public class RaycastFromPlayer : MonoBehaviour
             {
                 hitObj = hit.collider.GetComponent<MeshRenderer>();
                 hitObj.materials[1].SetFloat("_Scale", 1.03f);
+                Debug.Log("Glow!!!");
             }
 
             messageBox.SetActive(canUseDoor);
         }
+
+        
 
     }
 
