@@ -24,6 +24,12 @@ public class ObjectGlow : MonoBehaviour
     public Animator leftSewerDoor;
     public Animator rightSewerDoor;
 
+    public AudioSource buttonAudio;
+    public AudioClip buttonSound;
+    public AudioSource objectAudio;
+    public AudioSource objectAudio2;
+    public AudioSource objectAudio3;
+
 
 
 
@@ -101,9 +107,26 @@ public class ObjectGlow : MonoBehaviour
                 Debug.Log(hit.collider.name);
                 if (hit.collider.CompareTag("PickupItem"))
                 {
+
                     hit.collider.GetComponent<PickupObj>().Pickup();
                     heldObj = hit.collider.gameObject;
                     holdingItem = true;
+                    objectAudio = hit.collider.GetComponent<AudioSource>();
+                    objectAudio2 = hit.collider.GetComponent<AudioSource>();
+                    objectAudio3 = hit.collider.GetComponent<AudioSource>();
+
+                    if (objectAudio != null)
+                    {
+                        objectAudio.Play();
+                    }
+                    if (objectAudio2 != null)
+                    {
+                        objectAudio2.Play();
+                    }
+                    if (objectAudio3 != null)
+                    {
+                        objectAudio3.Play();
+                    }
                 }
 
             }
@@ -137,11 +160,14 @@ public class ObjectGlow : MonoBehaviour
 
                 if (hit.collider.CompareTag("Cell"))
                 {
+                    buttonAudio.PlayOneShot(buttonSound);
                     Destroy(cell3);
+                    
                 }
 
                 if (hit.collider.CompareTag("Wheel"))
                 {
+                    buttonAudio.PlayOneShot(buttonSound);
                     leftSewerDoor.SetTrigger("OpenDoor");
                     rightSewerDoor.SetTrigger("OpenDoor");
                     Debug.Log("OpenDoor!!!");
