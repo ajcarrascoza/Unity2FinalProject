@@ -24,7 +24,7 @@ public class RaycastFromPlayer : MonoBehaviour
     public Animator leftSewerDoor;
     public Animator rightSewerDoor;
 
-    
+   
 
 
     // Start is called before the first frame update
@@ -38,6 +38,11 @@ public class RaycastFromPlayer : MonoBehaviour
     {
         Debug.DrawRay(transform.position, transform.forward * raycastDistance, Color.green);
 
+        Debug.Log("Update running in: " + gameObject.name);
+
+        Debug.DrawRay(transform.position,
+                      transform.forward * raycastDistance,
+                      Color.red);
 
         if (redBox && blueBox && yellowBox)
         {
@@ -77,6 +82,7 @@ public class RaycastFromPlayer : MonoBehaviour
             bool canUseDoor = hit.collider.CompareTag("DoorButton")
                               && doorUnlocked;
 
+
             if (canPickUp || canUseDoor)
             {
                 hitObj = hit.collider.GetComponent<MeshRenderer>();
@@ -85,11 +91,13 @@ public class RaycastFromPlayer : MonoBehaviour
             }
 
             messageBox.SetActive(canUseDoor);
-        }
 
+            
+        }
         
 
     }
+
 
     public void PickupItem(InputAction.CallbackContext ctx)
     {

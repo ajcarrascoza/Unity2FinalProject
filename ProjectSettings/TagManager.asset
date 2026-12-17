@@ -11,6 +11,7 @@ TagManager:
   - ControlPanel
   - Enemy
   - Wheel
+  - Glow
   layers:
   - Default
   - TransparentFX
